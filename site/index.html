@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FLOCK &amp; CONQUER — Tiny Mana Studios</title>
+  <meta name="description" content="The real-time sheep herding strategy game. Command shepherds, sheepdogs and tractors in a classic isometric RTS where the sheep have minds of their own. Free in your desktop browser." />
+  <meta name="theme-color" content="#0b0f0d" />
+  <meta property="og:title" content="FLOCK &amp; CONQUER" />
+  <meta property="og:description" content="A classic military RTS that takes sheep herding ridiculously seriously. From Tiny Mana Studios." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="nav-brand" href="#top" aria-label="Flock &amp; Conquer home"><img src="assets/crest.webp" alt="" width="120" height="60" /></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#modes">Modes</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#devnotes">Dev notes</a>
+    </nav>
+    <a class="btn btn-red btn-sm" href="play/">Play now</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><img src="assets/hero.webp" alt="" /></div>
+    <div class="hero-inner">
+      <h1 class="sr-only">Flock &amp; Conquer</h1>
+      <img class="hero-logo" src="assets/crest.webp" alt="Flock &amp; Conquer" width="640" height="320" />
+      <p class="tagline">The real-time sheep herding strategy game.</p>
+      <p class="lede">Replace tanks with tractors, infantry with sheepdogs and military bases with ranches. Command your shepherds and dogs in a late-'90s isometric RTS that takes sheep herding with complete, unwavering seriousness. <b>You command the shepherds and the dogs. The sheep have minds of their own.</b></p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="play/">&#9654; Play now</a>
+        <button class="btn btn-steel" id="play-here" type="button">Play here</button>
+      </div>
+      <p class="hero-meta"><span class="pill">Early prototype · v0.1</span><span id="latest-version" class="latest">Free in your desktop browser · mouse and keyboard</span></p>
+    </div>
+  </section>
+
+  <section class="play-panel" id="play" hidden>
+    <div class="play-head">
+      <h2>Field operations</h2>
+      <div class="play-actions">
+        <button class="btn btn-steel btn-sm" id="fullscreen" type="button">Full screen</button>
+        <button class="btn btn-steel btn-sm" id="close-game" type="button">Close</button>
+      </div>
+    </div>
+    <div class="game-frame"></div>
+    <p class="fineprint"><kbd>Left-click</kbd> select · <kbd>Right-click</kbd> send · <kbd>WASD</kbd> pan · <kbd>Wheel</kbd> zoom · <kbd>F</kbd> Gather · <kbd>T</kbd> Drive · <kbd>Z</kbd>/<kbd>X</kbd> flank · <kbd>V</kbd> Lie Down · <kbd>G</kbd> gate · <kbd>F1</kbd> field manual. Best with a mouse on a desktop or laptop.</p>
+  </section>
+
+  <section class="features" id="features">
+    <div class="section-head">
+      <span class="eyebrow">Briefing</span>
+      <h2>Herding is the weapon. Grass is the war.</h2>
+    </div>
+    <div class="split">
+      <div class="split-media"><img src="assets/shot-herding.webp" alt="Moss the Border Collie holds the gate of the pen while the gathered flock grazes nearby" loading="lazy" /></div>
+      <div class="split-copy">
+        <h3>The sheep have minds of their own</h3>
+        <p>You never click a sheep and move it. Every sheep has its own fear, stubbornness, flock loyalty, curiosity and hunger. They flock, follow, graze, get thirsty and lie down. Some stand their ground and stare your dog down.</p>
+        <p>Pressure comes from <b>where your dog is and how fast it's coming</b>. Walk up steadily and the flock moves. Sprint in and it scatters. One frightened sheep can set off the whole flock. A badly placed dog will split it right at the gate.</p>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="split-media"><img src="assets/shot-territory.webp" alt="A skirmish in progress: blue and red outposts claim grazing zones on either bank of a river" loading="lazy" /></div>
+      <div class="split-copy">
+        <h3>Fight for every pasture</h3>
+        <p>Grazing land is the battlefield. Plant outposts to claim zones. Contested zones won't fall until the other side is driven out. Grass is renewable but exhaustible: overgraze a pasture and it goes bare.</p>
+        <p>Shear your flock for wool, sell it on a drifting market, and build sheds, pens, kennels and watchtowers from a classic construction sidebar. Rustle your rival's sheep into your pen. Send farmhands to tear down their fences. Mind the wolves.</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <figure class="card"><img src="assets/shot-skirmish.webp" alt="Highland Union ranch with a shearing shed and a flock grazing, the rest of the map under fog of war" loading="lazy" /><figcaption><b>Fog of war &amp; base building.</b> Scout the river fords, guard the ranch, and expand into the dark.</figcaption></figure>
+      <figure class="card"><img src="assets/shot-debug.webp" alt="Developer debug overlay showing sheep movement vectors, panic levels, the dog's influence radius and flock cohesion rings" loading="lazy" /><figcaption><b>Real simulation.</b> Press F3 to see every sheep's movement vector, panic level, the dog's pressure radius and flock cohesion.</figcaption></figure>
+      <figure class="card"><img src="assets/shot-menu.webp" alt="The Flock and Conquer main menu: a shepherd and her Border Collie before a red barn and a vast flock" loading="lazy" /><figcaption><b>Ridiculously serious.</b> Military chrome, tactical radar and an announcer who means every word: <i>"Flock secured."</i></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="commands" id="commands">
+    <div class="section-head">
+      <span class="eyebrow">Real handler's commands</span>
+      <h2>Ten words your dog understands</h2>
+    </div>
+    <div class="cmd-grid">
+      <div class="cmd"><b>Gather</b><span>Fetch the scattered groups into one flock and bring it to you.</span></div>
+      <div class="cmd"><b>Drive</b><span>Hold the balance point behind the flock and push it where you point.</span></div>
+      <div class="cmd"><b>Come Bye</b><span>Circle the flock clockwise.</span></div>
+      <div class="cmd"><b>Away to Me</b><span>Circle the flock counter-clockwise.</span></div>
+      <div class="cmd"><b>Walk Up</b><span>Walk steadily straight at the sheep.</span></div>
+      <div class="cmd"><b>Hold</b><span>Stand your ground.</span></div>
+      <div class="cmd"><b>Lie Down</b><span>Drop and take the pressure off. Calms a running flock.</span></div>
+      <div class="cmd"><b>Get Back</b><span>Give the sheep more room.</span></div>
+      <div class="cmd"><b>Shed</b><span>Split chosen sheep away from the rest.</span></div>
+      <div class="cmd"><b>Recall</b><span>Back to the shepherd.</span></div>
+    </div>
+    <p class="fineprint center">Border Collies are precise, Kelpies are fast and tireless, Australian Shepherds are strong all-rounders, and Great Pyrenees guard the flock against wolves.</p>
+  </section>
+
+  <section class="modes" id="modes">
+    <div class="section-head">
+      <span class="eyebrow">Theatres of operation</span>
+      <h2>Modes</h2>
+    </div>
+    <div class="mode-grid">
+      <div class="mode live"><span class="status">Playable</span><h3>Herding Trial</h3><p>One dog, one shepherd, 25 sheep, one pen. Gold, Silver or Bronze against the clock.</p></div>
+      <div class="mode live"><span class="status">Playable</span><h3>Skirmish</h3><p>1v1 against a rival rancher AI on a seeded river map. Pick its personality, the domination rules and a time limit.</p></div>
+      <div class="mode"><span class="status">Coming</span><h3>Campaign</h3><p>Operation Wool Rush, Bridge Over Troubled Pasture, The Battle of Baa Hill, The Final Shear.</p></div>
+      <div class="mode"><span class="status">Coming</span><h3>Multiplayer</h3><p>1v1 up to 8-player free-for-alls, private lobbies and ranked matches.</p></div>
+      <div class="mode"><span class="status">Coming</span><h3>Career</h3><p>One dog, twenty sheep and a modest ranch, all the way to the international championships.</p></div>
+      <div class="mode"><span class="status">Coming</span><h3>Sheepdog Trials · Sandbox</h3><p>Precision courses scored on time and control, and a field to build in.</p></div>
+    </div>
+  </section>
+
+  <section class="roadmap" id="roadmap">
+    <div class="section-head">
+      <span class="eyebrow">Campaign plan</span>
+      <h2>Roadmap</h2>
+    </div>
+    <ol class="road">
+      <li class="done"><b>Phase 0 · Architecture</b><span>Deterministic simulation, isometric renderer, art pipelines, tests.</span></li>
+      <li class="done"><b>Phase 1 · Herding prototype</b><span>The Herding Trial and all ten sheepdog commands.</span></li>
+      <li class="now"><b>Skirmish prototype</b><span>Territory, grass, wool, construction, rustling, predators, fog of war, rival AI. Playable now and being tuned.</span></li>
+      <li><b>Skirmish, full</b><span>Faction abilities, agricultural tech tree, more maps and victory conditions, weather.</span></li>
+      <li><b>Career &amp; campaign</b><span>Named dogs with careers, ranch ownership, story missions.</span></li>
+      <li><b>Multiplayer</b><span>Authoritative servers, private rooms with join codes, leaderboards.</span></li>
+      <li><b>Production polish</b><span>Final 8-direction art, music, voice, accessibility.</span></li>
+    </ol>
+  </section>
+
+  <section class="devnotes" id="devnotes">
+    <div class="section-head">
+      <span class="eyebrow">Field reports</span>
+      <h2>Dev notes</h2>
+    </div>
+    <div class="note-filters" role="group" aria-label="Filter dev notes">
+      <button class="chip on" data-tag="all" type="button">All</button>
+      <button class="chip" data-tag="new" type="button">New</button>
+      <button class="chip" data-tag="improved" type="button">Improved</button>
+      <button class="chip" data-tag="fixed" type="button">Fixed</button>
+    </div>
+    <div id="notes"><p class="fineprint">Loading…</p></div>
+  </section>
+
+  <footer class="foot">
+    <a href="#top"><img src="assets/tinymana.webp" alt="Tiny Mana Studios" width="200" height="51" /></a>
+    <p>Flock &amp; Conquer is an early prototype by Tiny Mana Studios. Original game; inspired by the great strategy games of the late 1990s.</p>
+    <p class="fineprint"><a href="play/">Play</a> · © 2026 Tiny Mana Studios</p>
+  </footer>
+  <script src="main.js" type="module"></script>
+</body>
+</html>

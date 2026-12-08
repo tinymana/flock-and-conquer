@@ -7,4 +7,5 @@
 - **New:** Skirmish vs an AI rancher: grazing zones, outposts, contested territory, renewable grass and overgrazing, shearing and a wool market, C&C-style construction sidebar, fences and gates, branding and rustling, sabotage, wolves and cougars, fog of war, domination victory, custom match rules.
 - **New:** Classic RTS controls, minimap, command queues, control groups, debug overlay (vectors, influence, cohesion, panic, paths, performance, entity counts).
 - **New:** Sprites re-extracted from the art pack with black fur restored and labels removed; studio 3D trees, rocks, fences, gate and well rendered into isometric pixel art.
+- **New:** Public website (`site/`) with dev notes; GitHub Pages deploys the site with the game under `/play/`.
 - **Fixed:** Invisible overlays could swallow clicks (CSS `display` overrode `hidden`).

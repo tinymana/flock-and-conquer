@@ -6,7 +6,9 @@
   "description": "Flock & Conquer — a real-time strategy game that takes sheep herding ridiculously seriously. Tiny Mana Studios.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/assemble-site.mjs",
+    "site:serve": "vite preview --outDir dist --port 4180",
+    "site:shots": "node tools/site/shots.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",

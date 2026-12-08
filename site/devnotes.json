@@ -1,0 +1,21 @@
+{
+  "_howto": "Newest first. Add an entry at the top each time you push an update; the website reads this file. tag: new | improved | fixed. Written for players, not developers.",
+  "notes": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-08",
+      "title": "First muster: the Herding Trial and Skirmish",
+      "items": [
+        { "tag": "new", "text": "The Herding Trial: Moss the Border Collie, a shepherd, 25 sheep and one pen. Get them all in, shut the gate, and race the clock for Gold." },
+        { "tag": "new", "text": "Sheep with minds of their own. Every sheep has its own fear, stubbornness, loyalty and curiosity. They flock, graze, get thirsty, lie down, stand up to dogs, and panic, and the panic spreads." },
+        { "tag": "new", "text": "Ten real sheepdog commands: Gather, Drive, Come Bye, Away to Me, Walk Up, Hold, Lie Down, Get Back, Shed and Recall. Your dog's position does all the work. Rush in and the flock scatters." },
+        { "tag": "new", "text": "Skirmish against a rival rancher AI: claim grazing zones with outposts, shear and sell wool, build your ranch, rustle their sheep into your pen and send farmhands to sabotage their fences." },
+        { "tag": "new", "text": "Grass you can run out of. Overgrazed pastures go bare and take time to recover, so move your flock on." },
+        { "tag": "new", "text": "Wolves and cougars raid the pastures and hunt the loneliest sheep. A Great Pyrenees guardian will see them off." },
+        { "tag": "new", "text": "Fog of war, a C&C-style build sidebar, minimap, control groups and command queues." },
+        { "tag": "new", "text": "New scenery from the studio's 3D models: pines, oaks, mossy boulders, timber fences, a hinged gate and a thatched well." },
+        { "tag": "improved", "text": "Cleaned-up sprites: the Border Collie's black coat is solid again, and no more stray labels or lines around the buildings." }
+      ]
+    }
+  ]
+}
