@@ -1,0 +1,779 @@
+{
+ "generatedBy": "tools/assets/extract.py",
+ "sprites": {
+  "barn": {
+   "category": "buildings",
+   "frameWidth": 132,
+   "frameHeight": 110,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/barn.png",
+     "frames": 1
+    }
+   }
+  },
+  "breeding_facility": {
+   "category": "buildings",
+   "frameWidth": 117,
+   "frameHeight": 94,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/breeding_facility.png",
+     "frames": 1
+    }
+   }
+  },
+  "feed_mill": {
+   "category": "buildings",
+   "frameWidth": 129,
+   "frameHeight": 87,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/feed_mill.png",
+     "frames": 1
+    }
+   }
+  },
+  "fence_corner": {
+   "category": "buildings",
+   "frameWidth": 96,
+   "frameHeight": 71,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/fence_corner.png",
+     "frames": 1
+    }
+   }
+  },
+  "fence_straight": {
+   "category": "buildings",
+   "frameWidth": 108,
+   "frameHeight": 59,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/fence_straight.png",
+     "frames": 1
+    }
+   }
+  },
+  "garage": {
+   "category": "buildings",
+   "frameWidth": 126,
+   "frameHeight": 87,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/garage.png",
+     "frames": 1
+    }
+   }
+  },
+  "gate_closed": {
+   "category": "buildings",
+   "frameWidth": 106,
+   "frameHeight": 52,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/gate_closed.png",
+     "frames": 1
+    }
+   }
+  },
+  "gate_open": {
+   "category": "buildings",
+   "frameWidth": 117,
+   "frameHeight": 68,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/gate_open.png",
+     "frames": 1
+    }
+   }
+  },
+  "generator": {
+   "category": "buildings",
+   "frameWidth": 122,
+   "frameHeight": 92,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/generator.png",
+     "frames": 1
+    }
+   }
+  },
+  "irrigation_pump": {
+   "category": "buildings",
+   "frameWidth": 121,
+   "frameHeight": 74,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/irrigation_pump.png",
+     "frames": 1
+    }
+   }
+  },
+  "kennel": {
+   "category": "buildings",
+   "frameWidth": 129,
+   "frameHeight": 105,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/kennel.png",
+     "frames": 1
+    }
+   }
+  },
+  "ranch_hq": {
+   "category": "buildings",
+   "frameWidth": 131,
+   "frameHeight": 108,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/ranch_hq.png",
+     "frames": 1
+    }
+   }
+  },
+  "research_center": {
+   "category": "buildings",
+   "frameWidth": 118,
+   "frameHeight": 100,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/research_center.png",
+     "frames": 1
+    }
+   }
+  },
+  "shearing_shed": {
+   "category": "buildings",
+   "frameWidth": 131,
+   "frameHeight": 109,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/shearing_shed.png",
+     "frames": 1
+    }
+   }
+  },
+  "sheep_pen": {
+   "category": "buildings",
+   "frameWidth": 117,
+   "frameHeight": 84,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/sheep_pen.png",
+     "frames": 1
+    }
+   }
+  },
+  "silo": {
+   "category": "buildings",
+   "frameWidth": 110,
+   "frameHeight": 97,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/silo.png",
+     "frames": 1
+    }
+   }
+  },
+  "training_ground": {
+   "category": "buildings",
+   "frameWidth": 123,
+   "frameHeight": 99,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/training_ground.png",
+     "frames": 1
+    }
+   }
+  },
+  "vet_clinic": {
+   "category": "buildings",
+   "frameWidth": 128,
+   "frameHeight": 89,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/vet_clinic.png",
+     "frames": 1
+    }
+   }
+  },
+  "watchtower": {
+   "category": "buildings",
+   "frameWidth": 113,
+   "frameHeight": 80,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/watchtower.png",
+     "frames": 1
+    }
+   }
+  },
+  "water_tower": {
+   "category": "buildings",
+   "frameWidth": 113,
+   "frameHeight": 93,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "buildings/water_tower.png",
+     "frames": 1
+    }
+   }
+  },
+  "outpost_flag": {
+   "category": "props",
+   "frameWidth": 46,
+   "frameHeight": 95,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "fixed",
+   "animations": {
+    "flags": {
+     "file": "props/outpost_flag_flags.png",
+     "frames": 3
+    }
+   }
+  },
+  "aussie": {
+   "category": "units",
+   "frameWidth": 47,
+   "frameHeight": 33,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/aussie_idle.png",
+     "frames": 5
+    },
+    "run": {
+     "file": "units/aussie_run.png",
+     "frames": 5
+    },
+    "herd": {
+     "file": "units/aussie_herd.png",
+     "frames": 5
+    },
+    "bark": {
+     "file": "units/aussie_bark.png",
+     "frames": 5
+    },
+    "lie": {
+     "file": "units/aussie_lie.png",
+     "frames": 5
+    }
+   }
+  },
+  "black_sheep": {
+   "category": "units",
+   "frameWidth": 43,
+   "frameHeight": 44,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/black_sheep_idle.png",
+     "frames": 5
+    }
+   }
+  },
+  "border_collie": {
+   "category": "units",
+   "frameWidth": 46,
+   "frameHeight": 34,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/border_collie_idle.png",
+     "frames": 5
+    },
+    "run": {
+     "file": "units/border_collie_run.png",
+     "frames": 5
+    },
+    "herd": {
+     "file": "units/border_collie_herd.png",
+     "frames": 5
+    },
+    "bark": {
+     "file": "units/border_collie_bark.png",
+     "frames": 5
+    },
+    "lie": {
+     "file": "units/border_collie_lie.png",
+     "frames": 5
+    }
+   }
+  },
+  "cougar": {
+   "category": "units",
+   "frameWidth": 62,
+   "frameHeight": 31,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/cougar_idle.png",
+     "frames": 4
+    },
+    "walk": {
+     "file": "units/cougar_walk.png",
+     "frames": 4
+    },
+    "run": {
+     "file": "units/cougar_run.png",
+     "frames": 3
+    },
+    "attack": {
+     "file": "units/cougar_attack.png",
+     "frames": 4
+    }
+   }
+  },
+  "farmhand": {
+   "category": "units",
+   "frameWidth": 36,
+   "frameHeight": 162,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/farmhand_idle.png",
+     "frames": 3
+    },
+    "walk": {
+     "file": "units/farmhand_walk.png",
+     "frames": 3
+    },
+    "work": {
+     "file": "units/farmhand_work.png",
+     "frames": 3
+    }
+   }
+  },
+  "guardian": {
+   "category": "units",
+   "frameWidth": 48,
+   "frameHeight": 35,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/guardian_idle.png",
+     "frames": 5
+    },
+    "run": {
+     "file": "units/guardian_run.png",
+     "frames": 5
+    },
+    "guard": {
+     "file": "units/guardian_guard.png",
+     "frames": 5
+    },
+    "bark": {
+     "file": "units/guardian_bark.png",
+     "frames": 5
+    },
+    "lie": {
+     "file": "units/guardian_lie.png",
+     "frames": 5
+    }
+   }
+  },
+  "kelpie": {
+   "category": "units",
+   "frameWidth": 47,
+   "frameHeight": 34,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/kelpie_idle.png",
+     "frames": 5
+    },
+    "run": {
+     "file": "units/kelpie_run.png",
+     "frames": 5
+    },
+    "herd": {
+     "file": "units/kelpie_herd.png",
+     "frames": 4
+    },
+    "bark": {
+     "file": "units/kelpie_bark.png",
+     "frames": 5
+    },
+    "lie": {
+     "file": "units/kelpie_lie.png",
+     "frames": 5
+    }
+   }
+  },
+  "ram": {
+   "category": "units",
+   "frameWidth": 45,
+   "frameHeight": 48,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/ram_idle.png",
+     "frames": 5
+    }
+   }
+  },
+  "sheep": {
+   "category": "units",
+   "frameWidth": 43,
+   "frameHeight": 30,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/sheep_idle.png",
+     "frames": 5
+    },
+    "walk": {
+     "file": "units/sheep_walk.png",
+     "frames": 5
+    },
+    "run": {
+     "file": "units/sheep_run.png",
+     "frames": 5
+    },
+    "graze": {
+     "file": "units/sheep_graze.png",
+     "frames": 5
+    },
+    "lie": {
+     "file": "units/sheep_lie.png",
+     "frames": 5
+    }
+   }
+  },
+  "shepherd": {
+   "category": "units",
+   "frameWidth": 32,
+   "frameHeight": 162,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/shepherd_idle.png",
+     "frames": 3
+    },
+    "walk": {
+     "file": "units/shepherd_walk.png",
+     "frames": 3
+    },
+    "work": {
+     "file": "units/shepherd_work.png",
+     "frames": 3
+    }
+   }
+  },
+  "vet": {
+   "category": "units",
+   "frameWidth": 36,
+   "frameHeight": 162,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "atlas component detection (not in pack manifest)",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/vet_idle.png",
+     "frames": 3
+    },
+    "walk": {
+     "file": "units/vet_walk.png",
+     "frames": 3
+    },
+    "work": {
+     "file": "units/vet_work.png",
+     "frames": 3
+    }
+   }
+  },
+  "wolf": {
+   "category": "units",
+   "frameWidth": 56,
+   "frameHeight": 34,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "right",
+   "animations": {
+    "idle": {
+     "file": "units/wolf_idle.png",
+     "frames": 4
+    },
+    "walk": {
+     "file": "units/wolf_walk.png",
+     "frames": 4
+    },
+    "run": {
+     "file": "units/wolf_run.png",
+     "frames": 4
+    },
+    "attack": {
+     "file": "units/wolf_attack.png",
+     "frames": 4
+    }
+   }
+  },
+  "atv": {
+   "category": "vehicles",
+   "frameWidth": 82,
+   "frameHeight": 64,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "vehicles/atv.png",
+     "frames": 1
+    }
+   }
+  },
+  "fence_builder": {
+   "category": "vehicles",
+   "frameWidth": 96,
+   "frameHeight": 70,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "vehicles/fence_builder.png",
+     "frames": 1
+    }
+   }
+  },
+  "livestock_truck": {
+   "category": "vehicles",
+   "frameWidth": 116,
+   "frameHeight": 68,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "vehicles/livestock_truck.png",
+     "frames": 1
+    }
+   }
+  },
+  "mobile_pen": {
+   "category": "vehicles",
+   "frameWidth": 97,
+   "frameHeight": 69,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "vehicles/mobile_pen.png",
+     "frames": 1
+    }
+   }
+  },
+  "tractor": {
+   "category": "vehicles",
+   "frameWidth": 90,
+   "frameHeight": 69,
+   "anchor": [
+    0.5,
+    1.0
+   ],
+   "source": "pack manifest rect, re-keyed",
+   "facing": "fixed",
+   "animations": {
+    "static": {
+     "file": "vehicles/tractor.png",
+     "frames": 1
+    }
+   }
+  }
+ }
+}

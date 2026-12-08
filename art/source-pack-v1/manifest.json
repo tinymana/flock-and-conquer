@@ -1,0 +1,1853 @@
+{
+  "assets": [
+    {
+      "path": "units/border_collie_idle_01.png",
+      "source_rect": [
+        76,
+        157,
+        123,
+        192
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_idle_02.png",
+      "source_rect": [
+        128,
+        157,
+        175,
+        192
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_idle_03.png",
+      "source_rect": [
+        180,
+        157,
+        227,
+        192
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_idle_04.png",
+      "source_rect": [
+        232,
+        157,
+        279,
+        192
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_idle_05.png",
+      "source_rect": [
+        284,
+        157,
+        331,
+        192
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_run_01.png",
+      "source_rect": [
+        76,
+        199,
+        123,
+        234
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_run_02.png",
+      "source_rect": [
+        128,
+        199,
+        175,
+        234
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_run_03.png",
+      "source_rect": [
+        180,
+        199,
+        227,
+        234
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_run_04.png",
+      "source_rect": [
+        232,
+        199,
+        279,
+        234
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_run_05.png",
+      "source_rect": [
+        284,
+        199,
+        331,
+        234
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_herd_01.png",
+      "source_rect": [
+        76,
+        240,
+        123,
+        275
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_herd_02.png",
+      "source_rect": [
+        128,
+        240,
+        175,
+        275
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_herd_03.png",
+      "source_rect": [
+        180,
+        240,
+        227,
+        275
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_herd_04.png",
+      "source_rect": [
+        232,
+        240,
+        279,
+        275
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_herd_05.png",
+      "source_rect": [
+        284,
+        240,
+        331,
+        275
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_bark_01.png",
+      "source_rect": [
+        76,
+        280,
+        123,
+        315
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_bark_02.png",
+      "source_rect": [
+        128,
+        280,
+        175,
+        315
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_bark_03.png",
+      "source_rect": [
+        180,
+        280,
+        227,
+        315
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_bark_04.png",
+      "source_rect": [
+        232,
+        280,
+        279,
+        315
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_bark_05.png",
+      "source_rect": [
+        284,
+        280,
+        331,
+        315
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_lie_01.png",
+      "source_rect": [
+        76,
+        320,
+        123,
+        355
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_lie_02.png",
+      "source_rect": [
+        128,
+        320,
+        175,
+        355
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_lie_03.png",
+      "source_rect": [
+        180,
+        320,
+        227,
+        355
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_lie_04.png",
+      "source_rect": [
+        232,
+        320,
+        279,
+        355
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/border_collie_lie_05.png",
+      "source_rect": [
+        284,
+        320,
+        331,
+        355
+      ],
+      "size": [
+        47,
+        35
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_idle_01.png",
+      "source_rect": [
+        76,
+        396,
+        123,
+        430
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_idle_02.png",
+      "source_rect": [
+        128,
+        396,
+        175,
+        430
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_idle_03.png",
+      "source_rect": [
+        180,
+        396,
+        227,
+        430
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_idle_04.png",
+      "source_rect": [
+        232,
+        396,
+        279,
+        430
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_idle_05.png",
+      "source_rect": [
+        284,
+        396,
+        331,
+        430
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_run_01.png",
+      "source_rect": [
+        76,
+        435,
+        123,
+        469
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_run_02.png",
+      "source_rect": [
+        128,
+        435,
+        175,
+        469
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_run_03.png",
+      "source_rect": [
+        180,
+        435,
+        227,
+        469
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_run_04.png",
+      "source_rect": [
+        232,
+        435,
+        279,
+        469
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_run_05.png",
+      "source_rect": [
+        284,
+        435,
+        331,
+        469
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_herd_01.png",
+      "source_rect": [
+        76,
+        475,
+        123,
+        509
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_herd_02.png",
+      "source_rect": [
+        128,
+        475,
+        175,
+        509
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_herd_03.png",
+      "source_rect": [
+        180,
+        475,
+        227,
+        509
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_herd_04.png",
+      "source_rect": [
+        232,
+        475,
+        279,
+        509
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_herd_05.png",
+      "source_rect": [
+        284,
+        475,
+        331,
+        509
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_bark_01.png",
+      "source_rect": [
+        76,
+        514,
+        123,
+        548
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_bark_02.png",
+      "source_rect": [
+        128,
+        514,
+        175,
+        548
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_bark_03.png",
+      "source_rect": [
+        180,
+        514,
+        227,
+        548
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_bark_04.png",
+      "source_rect": [
+        232,
+        514,
+        279,
+        548
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_bark_05.png",
+      "source_rect": [
+        284,
+        514,
+        331,
+        548
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_lie_01.png",
+      "source_rect": [
+        76,
+        550,
+        123,
+        584
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_lie_02.png",
+      "source_rect": [
+        128,
+        550,
+        175,
+        584
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_lie_03.png",
+      "source_rect": [
+        180,
+        550,
+        227,
+        584
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_lie_04.png",
+      "source_rect": [
+        232,
+        550,
+        279,
+        584
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/kelpie_lie_05.png",
+      "source_rect": [
+        284,
+        550,
+        331,
+        584
+      ],
+      "size": [
+        47,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_idle_01.png",
+      "source_rect": [
+        413,
+        43,
+        456,
+        75
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_idle_02.png",
+      "source_rect": [
+        468,
+        43,
+        511,
+        75
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_idle_03.png",
+      "source_rect": [
+        523,
+        43,
+        566,
+        75
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_idle_04.png",
+      "source_rect": [
+        578,
+        43,
+        621,
+        75
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_idle_05.png",
+      "source_rect": [
+        633,
+        43,
+        676,
+        75
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_walk_01.png",
+      "source_rect": [
+        413,
+        87,
+        456,
+        119
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_walk_02.png",
+      "source_rect": [
+        468,
+        87,
+        511,
+        119
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_walk_03.png",
+      "source_rect": [
+        523,
+        87,
+        566,
+        119
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_walk_04.png",
+      "source_rect": [
+        578,
+        87,
+        621,
+        119
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_walk_05.png",
+      "source_rect": [
+        633,
+        87,
+        676,
+        119
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_run_01.png",
+      "source_rect": [
+        413,
+        131,
+        456,
+        163
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_run_02.png",
+      "source_rect": [
+        468,
+        131,
+        511,
+        163
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_run_03.png",
+      "source_rect": [
+        523,
+        131,
+        566,
+        163
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_run_04.png",
+      "source_rect": [
+        578,
+        131,
+        621,
+        163
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_run_05.png",
+      "source_rect": [
+        633,
+        131,
+        676,
+        163
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_graze_01.png",
+      "source_rect": [
+        413,
+        175,
+        456,
+        207
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_graze_02.png",
+      "source_rect": [
+        468,
+        175,
+        511,
+        207
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_graze_03.png",
+      "source_rect": [
+        523,
+        175,
+        566,
+        207
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_graze_04.png",
+      "source_rect": [
+        578,
+        175,
+        621,
+        207
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_graze_05.png",
+      "source_rect": [
+        633,
+        175,
+        676,
+        207
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_lie_01.png",
+      "source_rect": [
+        413,
+        218,
+        456,
+        250
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_lie_02.png",
+      "source_rect": [
+        468,
+        218,
+        511,
+        250
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_lie_03.png",
+      "source_rect": [
+        523,
+        218,
+        566,
+        250
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_lie_04.png",
+      "source_rect": [
+        578,
+        218,
+        621,
+        250
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/sheep_lie_05.png",
+      "source_rect": [
+        633,
+        218,
+        676,
+        250
+      ],
+      "size": [
+        43,
+        32
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_idle_01.png",
+      "source_rect": [
+        410,
+        477,
+        468,
+        511
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_idle_02.png",
+      "source_rect": [
+        479,
+        477,
+        537,
+        511
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_idle_03.png",
+      "source_rect": [
+        548,
+        477,
+        606,
+        511
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_idle_04.png",
+      "source_rect": [
+        617,
+        477,
+        675,
+        511
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_walk_01.png",
+      "source_rect": [
+        410,
+        514,
+        468,
+        548
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_walk_02.png",
+      "source_rect": [
+        479,
+        514,
+        537,
+        548
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_walk_03.png",
+      "source_rect": [
+        548,
+        514,
+        606,
+        548
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_walk_04.png",
+      "source_rect": [
+        617,
+        514,
+        675,
+        548
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_run_01.png",
+      "source_rect": [
+        410,
+        550,
+        468,
+        584
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_run_02.png",
+      "source_rect": [
+        479,
+        550,
+        537,
+        584
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_run_03.png",
+      "source_rect": [
+        548,
+        550,
+        606,
+        584
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_run_04.png",
+      "source_rect": [
+        617,
+        550,
+        675,
+        584
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_attack_01.png",
+      "source_rect": [
+        410,
+        588,
+        468,
+        622
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_attack_02.png",
+      "source_rect": [
+        479,
+        588,
+        537,
+        622
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_attack_03.png",
+      "source_rect": [
+        548,
+        588,
+        606,
+        622
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/wolf_attack_04.png",
+      "source_rect": [
+        617,
+        588,
+        675,
+        622
+      ],
+      "size": [
+        58,
+        34
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_idle_01.png",
+      "source_rect": [
+        405,
+        666,
+        469,
+        699
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_idle_02.png",
+      "source_rect": [
+        474,
+        666,
+        538,
+        699
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_idle_03.png",
+      "source_rect": [
+        543,
+        666,
+        607,
+        699
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_idle_04.png",
+      "source_rect": [
+        612,
+        666,
+        676,
+        699
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_walk_01.png",
+      "source_rect": [
+        405,
+        703,
+        469,
+        736
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_walk_02.png",
+      "source_rect": [
+        474,
+        703,
+        538,
+        736
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_walk_03.png",
+      "source_rect": [
+        543,
+        703,
+        607,
+        736
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_walk_04.png",
+      "source_rect": [
+        612,
+        703,
+        676,
+        736
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_run_01.png",
+      "source_rect": [
+        405,
+        740,
+        469,
+        773
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_run_02.png",
+      "source_rect": [
+        474,
+        740,
+        538,
+        773
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_run_03.png",
+      "source_rect": [
+        543,
+        740,
+        607,
+        773
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_run_04.png",
+      "source_rect": [
+        612,
+        740,
+        676,
+        773
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_attack_01.png",
+      "source_rect": [
+        405,
+        778,
+        469,
+        811
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_attack_02.png",
+      "source_rect": [
+        474,
+        778,
+        538,
+        811
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_attack_03.png",
+      "source_rect": [
+        543,
+        778,
+        607,
+        811
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "units/cougar_attack_04.png",
+      "source_rect": [
+        612,
+        778,
+        676,
+        811
+      ],
+      "size": [
+        64,
+        33
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/ranch_hq.png",
+      "source_rect": [
+        692,
+        32,
+        827,
+        151
+      ],
+      "size": [
+        135,
+        119
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/sheep_pen.png",
+      "source_rect": [
+        829,
+        32,
+        964,
+        151
+      ],
+      "size": [
+        135,
+        119
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/barn.png",
+      "source_rect": [
+        966,
+        32,
+        1101,
+        151
+      ],
+      "size": [
+        135,
+        119
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/shearing_shed.png",
+      "source_rect": [
+        1103,
+        32,
+        1238,
+        151
+      ],
+      "size": [
+        135,
+        119
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/kennel.png",
+      "source_rect": [
+        1240,
+        32,
+        1375,
+        151
+      ],
+      "size": [
+        135,
+        119
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/vet_clinic.png",
+      "source_rect": [
+        692,
+        175,
+        827,
+        287
+      ],
+      "size": [
+        135,
+        112
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/research_center.png",
+      "source_rect": [
+        829,
+        175,
+        964,
+        287
+      ],
+      "size": [
+        135,
+        112
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/training_ground.png",
+      "source_rect": [
+        966,
+        175,
+        1101,
+        287
+      ],
+      "size": [
+        135,
+        112
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/breeding_facility.png",
+      "source_rect": [
+        1103,
+        175,
+        1238,
+        287
+      ],
+      "size": [
+        135,
+        112
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/garage.png",
+      "source_rect": [
+        1240,
+        175,
+        1375,
+        287
+      ],
+      "size": [
+        135,
+        112
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/silo.png",
+      "source_rect": [
+        692,
+        310,
+        827,
+        423
+      ],
+      "size": [
+        135,
+        113
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/feed_mill.png",
+      "source_rect": [
+        829,
+        310,
+        964,
+        423
+      ],
+      "size": [
+        135,
+        113
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/water_tower.png",
+      "source_rect": [
+        966,
+        310,
+        1101,
+        423
+      ],
+      "size": [
+        135,
+        113
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/irrigation_pump.png",
+      "source_rect": [
+        1103,
+        310,
+        1238,
+        423
+      ],
+      "size": [
+        135,
+        113
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/generator.png",
+      "source_rect": [
+        1240,
+        310,
+        1375,
+        423
+      ],
+      "size": [
+        135,
+        113
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/watchtower.png",
+      "source_rect": [
+        692,
+        444,
+        827,
+        529
+      ],
+      "size": [
+        135,
+        85
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/fence_straight.png",
+      "source_rect": [
+        829,
+        444,
+        964,
+        529
+      ],
+      "size": [
+        135,
+        85
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/fence_corner.png",
+      "source_rect": [
+        966,
+        444,
+        1101,
+        529
+      ],
+      "size": [
+        135,
+        85
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/gate_closed.png",
+      "source_rect": [
+        1103,
+        444,
+        1238,
+        529
+      ],
+      "size": [
+        135,
+        85
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "buildings/gate_open.png",
+      "source_rect": [
+        1240,
+        444,
+        1375,
+        529
+      ],
+      "size": [
+        135,
+        85
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "vehicles/tractor.png",
+      "source_rect": [
+        700,
+        583,
+        832,
+        656
+      ],
+      "size": [
+        132,
+        73
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "vehicles/atv.png",
+      "source_rect": [
+        836,
+        583,
+        968,
+        656
+      ],
+      "size": [
+        132,
+        73
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "vehicles/livestock_truck.png",
+      "source_rect": [
+        972,
+        583,
+        1104,
+        656
+      ],
+      "size": [
+        132,
+        73
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "vehicles/mobile_pen.png",
+      "source_rect": [
+        1108,
+        583,
+        1240,
+        656
+      ],
+      "size": [
+        132,
+        73
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    },
+    {
+      "path": "vehicles/fence_builder.png",
+      "source_rect": [
+        1244,
+        583,
+        1376,
+        656
+      ],
+      "size": [
+        132,
+        73
+      ],
+      "status": "prototype crop; inspect edges and alignment"
+    }
+  ],
+  "notes": "Approximate crops from illustrated atlas; not validated animation frames or directional sets. Black-key alpha may remove dark details."
+}

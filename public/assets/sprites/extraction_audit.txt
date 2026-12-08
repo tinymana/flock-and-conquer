@@ -1,0 +1,222 @@
+buildings | barn | static | 01 | 132x110; removed 21px of stray fragments/labels/borders
+buildings | breeding_facility | static | 01 | 117x94; removed 524px of stray fragments/labels/borders
+buildings | feed_mill | static | 01 | 129x87; removed 395px of stray fragments/labels/borders
+buildings | fence_corner | static | 01 | 96x71; removed 194px of stray fragments/labels/borders
+buildings | fence_straight | static | 01 | 108x59; removed 173px of stray fragments/labels/borders
+buildings | garage | static | 01 | 126x87; removed 398px of stray fragments/labels/borders
+buildings | gate_closed | static | 01 | 106x52; removed 235px of stray fragments/labels/borders
+buildings | gate_open | static | 01 | 117x68; removed 234px of stray fragments/labels/borders
+buildings | generator | static | 01 | 122x92; removed 516px of stray fragments/labels/borders
+buildings | irrigation_pump | static | 01 | 121x74; removed 730px of stray fragments/labels/borders
+buildings | kennel | static | 01 | 129x105; removed 6px of stray fragments/labels/borders
+buildings | ranch_hq | static | 01 | 131x108; removed 272px of stray fragments/labels/borders
+buildings | research_center | static | 01 | 118x100; removed 374px of stray fragments/labels/borders
+buildings | shearing_shed | static | 01 | 131x109; removed 6px of stray fragments/labels/borders
+buildings | sheep_pen | static | 01 | 117x84; removed 371px of stray fragments/labels/borders
+buildings | silo | static | 01 | 110x97; removed 156px of stray fragments/labels/borders
+buildings | training_ground | static | 01 | 123x99; removed 379px of stray fragments/labels/borders
+buildings | vet_clinic | static | 01 | 128x89; removed 380px of stray fragments/labels/borders
+buildings | watchtower | static | 01 | 113x80; removed 72px of stray fragments/labels/borders
+buildings | water_tower | static | 01 | 113x93; removed 636px of stray fragments/labels/borders
+props | outpost_flag | flags | 01 | 46x95; removed 10px of stray fragments/labels/borders
+props | outpost_flag | flags | 02 | 45x95; removed 43px of stray fragments/labels/borders
+props | outpost_flag | flags | 03 | 45x95; removed 19px of stray fragments/labels/borders
+units | aussie | idle | 01 | 43x32
+units | aussie | idle | 02 | 42x32
+units | aussie | idle | 03 | 40x32
+units | aussie | idle | 04 | 40x32
+units | aussie | idle | 05 | 40x32
+units | aussie | run | 01 | 46x26
+units | aussie | run | 02 | 46x25
+units | aussie | run | 03 | 45x24
+units | aussie | run | 04 | 45x25
+units | aussie | run | 05 | 43x24
+units | aussie | herd | 01 | 45x29
+units | aussie | herd | 02 | 43x26
+units | aussie | herd | 03 | 44x25
+units | aussie | herd | 04 | 46x24
+units | aussie | herd | 05 | 44x30
+units | aussie | bark | 01 | 45x33
+units | aussie | bark | 02 | 47x32
+units | aussie | bark | 03 | 45x32
+units | aussie | bark | 04 | 44x32
+units | aussie | bark | 05 | 44x32
+units | aussie | lie | 01 | 44x19
+units | aussie | lie | 02 | 44x19
+units | aussie | lie | 03 | 45x18
+units | aussie | lie | 04 | 44x19
+units | aussie | lie | 05 | 43x18
+units | black_sheep | idle | 01 | 43x41; removed 183px of stray fragments/labels/borders
+units | black_sheep | idle | 02 | 43x42; removed 22px of stray fragments/labels/borders
+units | black_sheep | idle | 03 | 42x44; removed 24px of stray fragments/labels/borders
+units | black_sheep | idle | 04 | 42x44; removed 57px of stray fragments/labels/borders
+units | black_sheep | idle | 05 | 42x44; removed 21px of stray fragments/labels/borders
+units | border_collie | idle | 01 | 41x34
+units | border_collie | idle | 02 | 41x34
+units | border_collie | idle | 03 | 39x34
+units | border_collie | idle | 04 | 37x34
+units | border_collie | idle | 05 | 38x33
+units | border_collie | run | 01 | 44x29
+units | border_collie | run | 02 | 46x29
+units | border_collie | run | 03 | 43x27
+units | border_collie | run | 04 | 42x28
+units | border_collie | run | 05 | 42x26
+units | border_collie | herd | 01 | 39x31
+units | border_collie | herd | 02 | 42x28
+units | border_collie | herd | 03 | 44x29
+units | border_collie | herd | 04 | 43x27
+units | border_collie | herd | 05 | 42x29
+units | border_collie | bark | 01 | 42x33
+units | border_collie | bark | 02 | 44x33
+units | border_collie | bark | 03 | 44x34
+units | border_collie | bark | 04 | 44x33
+units | border_collie | bark | 05 | 43x32
+units | border_collie | lie | 01 | 44x20
+units | border_collie | lie | 02 | 44x20
+units | border_collie | lie | 03 | 43x20
+units | border_collie | lie | 04 | 42x19
+units | border_collie | lie | 05 | 43x19
+units | cougar | run | 04 | SKIPPED on inspection (bad crop)
+units | cougar | idle | 01 | 62x28
+units | cougar | idle | 02 | 61x27
+units | cougar | idle | 03 | 60x28
+units | cougar | idle | 04 | 58x28
+units | cougar | walk | 01 | 56x26
+units | cougar | walk | 02 | 60x26
+units | cougar | walk | 03 | 59x27
+units | cougar | walk | 04 | 58x26; removed 5px of stray fragments/labels/borders
+units | cougar | run | 01 | 58x24; removed 36px of stray fragments/labels/borders
+units | cougar | run | 02 | 51x24; removed 68px of stray fragments/labels/borders
+units | cougar | run | 03 | 50x24; removed 97px of stray fragments/labels/borders
+units | cougar | attack | 01 | 57x26; removed 128px of stray fragments/labels/borders
+units | cougar | attack | 02 | 52x25; removed 137px of stray fragments/labels/borders
+units | cougar | attack | 03 | 48x27; removed 155px of stray fragments/labels/borders
+units | cougar | attack | 04 | 57x31; cleared 121px attached border line
+units | farmhand | idle | 01 | 26x52
+units | farmhand | idle | 02 | 23x52
+units | farmhand | idle | 03 | 21x52
+units | farmhand | walk | 01 | 36x162
+units | farmhand | walk | 02 | 24x52
+units | farmhand | walk | 03 | 30x162
+units | farmhand | work | 01 | 24x47
+units | farmhand | work | 02 | 24x47
+units | farmhand | work | 03 | 23x47
+units | guardian | idle | 01 | 41x34
+units | guardian | idle | 02 | 42x34
+units | guardian | idle | 03 | 42x34
+units | guardian | idle | 04 | 40x34
+units | guardian | idle | 05 | 41x33
+units | guardian | run | 01 | 46x33
+units | guardian | run | 02 | 48x31
+units | guardian | run | 03 | 48x30
+units | guardian | run | 04 | 47x31
+units | guardian | run | 05 | 45x32
+units | guardian | guard | 01 | 45x35
+units | guardian | guard | 02 | 45x35
+units | guardian | guard | 03 | 45x35
+units | guardian | guard | 04 | 46x33
+units | guardian | guard | 05 | 44x33
+units | guardian | bark | 01 | 45x35
+units | guardian | bark | 02 | 44x35
+units | guardian | bark | 03 | 45x35
+units | guardian | bark | 04 | 44x33
+units | guardian | bark | 05 | 45x33
+units | guardian | lie | 01 | 44x19
+units | guardian | lie | 02 | 45x19
+units | guardian | lie | 03 | 45x20
+units | guardian | lie | 04 | 44x20
+units | guardian | lie | 05 | 43x19
+units | kelpie | herd | 01 | SKIPPED on inspection (bad crop)
+units | kelpie | idle | 01 | 43x34
+units | kelpie | idle | 02 | 42x34
+units | kelpie | idle | 03 | 39x34
+units | kelpie | idle | 04 | 40x34
+units | kelpie | idle | 05 | 40x34
+units | kelpie | run | 01 | 47x28
+units | kelpie | run | 02 | 43x25
+units | kelpie | run | 03 | 41x25
+units | kelpie | run | 04 | 41x25
+units | kelpie | run | 05 | 41x24
+units | kelpie | herd | 02 | 45x25; removed 51px of stray fragments/labels/borders
+units | kelpie | herd | 03 | 43x25; removed 51px of stray fragments/labels/borders
+units | kelpie | herd | 04 | 42x26; removed 54px of stray fragments/labels/borders
+units | kelpie | herd | 05 | 42x26; removed 44px of stray fragments/labels/borders
+units | kelpie | bark | 01 | 42x23; removed 2px of stray fragments/labels/borders
+units | kelpie | bark | 02 | 43x22; removed 1px of stray fragments/labels/borders
+units | kelpie | bark | 03 | 43x22; removed 2px of stray fragments/labels/borders
+units | kelpie | bark | 04 | 43x22; removed 2px of stray fragments/labels/borders
+units | kelpie | bark | 05 | 44x23; removed 1px of stray fragments/labels/borders
+units | kelpie | lie | 01 | 42x16; removed 253px of stray fragments/labels/borders
+units | kelpie | lie | 02 | 42x16; removed 250px of stray fragments/labels/borders
+units | kelpie | lie | 03 | 42x16; removed 235px of stray fragments/labels/borders
+units | kelpie | lie | 04 | 42x16; removed 236px of stray fragments/labels/borders
+units | kelpie | lie | 05 | 43x16; removed 277px of stray fragments/labels/borders
+units | ram | idle | 01 | 45x46
+units | ram | idle | 02 | 45x47
+units | ram | idle | 03 | 43x47
+units | ram | idle | 04 | 43x48
+units | ram | idle | 05 | 44x47
+units | sheep | idle | 01 | 40x30
+units | sheep | idle | 02 | 42x30
+units | sheep | idle | 03 | 40x30
+units | sheep | idle | 04 | 36x30
+units | sheep | idle | 05 | 33x30; removed 32px of stray fragments/labels/borders
+units | sheep | walk | 01 | 42x28
+units | sheep | walk | 02 | 42x28
+units | sheep | walk | 03 | 38x29
+units | sheep | walk | 04 | 35x28
+units | sheep | walk | 05 | 31x29; removed 32px of stray fragments/labels/borders
+units | sheep | run | 01 | 43x29
+units | sheep | run | 02 | 43x28
+units | sheep | run | 03 | 43x28
+units | sheep | run | 04 | 43x27
+units | sheep | run | 05 | 36x26; removed 32px of stray fragments/labels/borders
+units | sheep | graze | 01 | 40x19
+units | sheep | graze | 02 | 41x19
+units | sheep | graze | 03 | 41x19
+units | sheep | graze | 04 | 39x19
+units | sheep | graze | 05 | 35x19; removed 32px of stray fragments/labels/borders
+units | sheep | lie | 01 | 35x22
+units | sheep | lie | 02 | 38x22
+units | sheep | lie | 03 | 42x22
+units | sheep | lie | 04 | 38x22
+units | sheep | lie | 05 | 35x22; removed 32px of stray fragments/labels/borders
+units | shepherd | idle | 01 | 24x52
+units | shepherd | idle | 02 | 22x52
+units | shepherd | idle | 03 | 22x51
+units | shepherd | walk | 01 | 23x51
+units | shepherd | walk | 02 | 22x50
+units | shepherd | walk | 03 | 32x162
+units | shepherd | work | 01 | 21x47
+units | shepherd | work | 02 | 21x46
+units | shepherd | work | 03 | 22x47
+units | vet | idle | 01 | 27x52
+units | vet | idle | 02 | 23x51
+units | vet | idle | 03 | 22x52
+units | vet | walk | 01 | 36x162
+units | vet | walk | 02 | 23x51
+units | vet | walk | 03 | 23x51
+units | vet | work | 01 | 27x47
+units | vet | work | 02 | 22x46; cleared 10px attached border line
+units | vet | work | 03 | 23x47
+units | wolf | idle | 01 | 52x31
+units | wolf | idle | 02 | 50x31
+units | wolf | idle | 03 | 48x31
+units | wolf | idle | 04 | 46x31
+units | wolf | walk | 01 | 56x30
+units | wolf | walk | 02 | 54x30
+units | wolf | walk | 03 | 51x29
+units | wolf | walk | 04 | 49x29
+units | wolf | run | 01 | 56x25
+units | wolf | run | 02 | 52x27
+units | wolf | run | 03 | 50x27; removed 13px of stray fragments/labels/borders
+units | wolf | run | 04 | 49x29; removed 16px of stray fragments/labels/borders
+units | wolf | attack | 01 | 55x31
+units | wolf | attack | 02 | 53x31
+units | wolf | attack | 03 | 54x34
+units | wolf | attack | 04 | 52x34; removed 1px of stray fragments/labels/borders
+vehicles | atv | static | 01 | 82x64; removed 119px of stray fragments/labels/borders
+vehicles | fence_builder | static | 01 | 96x70; removed 1px of stray fragments/labels/borders
+vehicles | livestock_truck | static | 01 | 116x68; removed 226px of stray fragments/labels/borders
+vehicles | mobile_pen | static | 01 | 97x69
+vehicles | tractor | static | 01 | 90x69; removed 276px of stray fragments/labels/borders

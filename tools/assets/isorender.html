@@ -1,0 +1,63 @@
+<!doctype html><html><body style="margin:0;background:transparent">
+<script type="importmap">{"imports":{"three":"./three.module.js","three/addons/":"./jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+window.loadModel = async (url) => {
+  const gltf = await new GLTFLoader().loadAsync(url);
+  const root = gltf.scene;
+  const box = new THREE.Box3().setFromObject(root), size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
+  root.position.sub(new THREE.Vector3(c.x, box.min.y, c.z));
+  let tris = 0; root.traverse((o) => { if (o.isMesh) { tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3; o.castShadow = false; } });
+  window.model = root; window.msize = size;
+  return { size: [size.x, size.y, size.z], tris, anims: gltf.animations.length };
+};
+// isometric-style view: orthographic camera, elevation ~30deg, azimuth in degrees
+window.render = (az, W, H, elev = 30) => {
+  renderer.setSize(W, H);
+  const scene = new THREE.Scene();
+  scene.add(window.model);
+  scene.add(new THREE.HemisphereLight(0xfff4e0, 0x4a5a30, 1.6));
+  const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-3, 6, 4); scene.add(sun);
+  const s = window.msize, r = Math.max(s.x, s.y, s.z) * 0.62;
+  const cam = new THREE.OrthographicCamera(-r * W / H, r * W / H, r * 1.0, -r * 1.0, 0.01, 1000);
+  const a = az * Math.PI / 180, e = elev * Math.PI / 180, d = r * 10;
+  cam.position.set(Math.sin(a) * Math.cos(e) * d, s.y * 0.45 + Math.sin(e) * d, Math.cos(a) * Math.cos(e) * d);
+  cam.lookAt(0, s.y * 0.45, 0);
+  renderer.render(scene, cam);
+  return renderer.domElement.toDataURL('image/png');
+};
+// Pixel-exact isometric render matching the game: K px per tile-unit, 30deg elevation (2:1 diamonds).
+// The model's ground origin lands at the canvas centre. opts: {scale, rotY, hinge}
+window.renderIso = (az, K, W, H, opts = {}) => {
+  renderer.setSize(W, H);
+  const scene = new THREE.Scene();
+  const holder = new THREE.Group();
+  const m = window.model;
+  m.scale.setScalar(opts.scale ?? 1);
+  m.rotation.set(0, 0, 0);
+  if (opts.hinge) {
+    // swing about the left end (x = -len/2), for an open gate
+    const pivot = new THREE.Group(); const len = window.msize.x * (opts.scale ?? 1);
+    m.position.x += len / 2; pivot.add(m); pivot.rotation.y = opts.hinge; pivot.position.x = -len / 2; holder.add(pivot);
+    window._undo = () => { m.position.x -= len / 2; };
+  } else { holder.add(m); window._undo = null; }
+  holder.rotation.y = opts.rotY ?? 0;
+  scene.add(holder);
+  scene.add(new THREE.HemisphereLight(0xfff2dc, 0x3d4a2a, 1.5));
+  const sun = new THREE.DirectionalLight(0xffffff, 2.4); sun.position.set(-4, 7, 2); scene.add(sun);
+  const cam = new THREE.OrthographicCamera(-W / 2 / K, W / 2 / K, H / 2 / K, -H / 2 / K, -100, 100);
+  const a = az * Math.PI / 180, e = 30 * Math.PI / 180;
+  cam.position.set(Math.sin(a) * Math.cos(e) * 10, Math.sin(e) * 10, Math.cos(a) * Math.cos(e) * 10);
+  cam.lookAt(0, 0, 0);
+  renderer.render(scene, cam);
+  const url = renderer.domElement.toDataURL('image/png');
+  if (window._undo) window._undo();
+  return url;
+};
+window.ready = true;
+</script></body></html>

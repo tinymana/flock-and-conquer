@@ -1,0 +1,27 @@
+{
+  "name": "flock-and-conquer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Flock & Conquer — a real-time strategy game that takes sheep herding ridiculously seriously. Tiny Mana Studios.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "assets": "python3 -I tools/assets/extract.py art/source-pack-v1 public/assets/sprites"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "^5.3.1",
+    "@fontsource/russo-one": "^5.3.1",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "^1.63.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
