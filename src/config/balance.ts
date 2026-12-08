@@ -208,6 +208,8 @@ export interface Balance {
   vehicleTypes: Record<string, VehicleType>;
   buildings: Record<string, BuildingType>;
   fence: { costPerEdge: number; hp: number; gateCost: number };
+  /** Neutral cattle: wandering obstacles (no owner, can't be herded or ordered). */
+  cattle: { radius: number; walkSpeed: number; wanderRadius: number; graze: [number, number]; sheepAvoid: number; herdSize: [number, number] };
   ai: { thinkInterval: number; maxDogs: number; maxGuardians: number; maxFarmhands: number };
 }
 
@@ -392,6 +394,7 @@ export const DEFAULT_BALANCE: Balance = {
     },
   },
   fence: { costPerEdge: 8, hp: 120, gateCost: 40 },
+  cattle: { radius: 0.5, walkSpeed: 0.55, wanderRadius: 6, graze: [6, 18], sheepAvoid: 0.9, herdSize: [2, 3] },
   ai: { thinkInterval: 1.5, maxDogs: 4, maxGuardians: 2, maxFarmhands: 2 },
 };
 

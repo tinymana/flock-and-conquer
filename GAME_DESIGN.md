@@ -46,6 +46,7 @@ Dogs never "attach" sheep. Commands only choose where the dog stands, how fast i
 - **Branding & rustling:** sheep driven into your pen or HQ corral become yours, including your rival's.
 - **Construction (C&C sidebar):** pay, build over time, place when ready. Outpost, Shearing Shed, Sheep Pen, Kennel, Watchtower, Irrigation Pump, Garage, plus fences (per panel) and gates. Units: Collie, Kelpie, Aussie, Pyrenees, Shepherd, Farmhand, ATV, Tractor.
 - **Competitive tools:** rival flock raids/rustling, counter-herding, guardian dogs, fence construction **and sabotage** (farmhands, blocked while guarded), gate control, vehicle blockades, outposts, fog of war, scouting (ATV, watchtower).
+- **Cattle:** neutral Holstein, Hereford and Ayrshire cows wander and graze near home in mirrored herds. They're obstacles: sheep flow round them, dogs and vehicles get shoved aside, and nobody can own or herd them.
 - **Predators:** wolf packs and cougars raid on a timer, stalk the most isolated sheep, and flee from dogs (guardians most).
 - **Victory:** domination (configurable share of zones held for 60 s) or highest score at the time limit.
 

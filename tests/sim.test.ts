@@ -234,6 +234,34 @@ describe('predators', () => {
   });
 });
 
+describe('cattle', () => {
+  it('cows wander near home and act as obstacles: sheep go round calmly, dogs are pushed aside', () => {
+    const w = openField('cows');
+    const cow = w.addCow('holstein', 15, 15);
+    const sheep = Array.from({ length: 8 }, (_, i) => w.addSheep('merino', 12 + (i % 4) * 0.6, 14 + Math.floor(i / 4) * 0.6));
+    const dog = w.addDog('collie', 0, 8, 15);
+    w.submit({ t: 'order', player: 0, units: [dog.id], order: { type: 'move', x: 22, y: 15 }, queue: false });
+    let minGap = Infinity, minDogGap = Infinity, maxPanicFromCowAlone = 0;
+    for (let i = 0; i < 30 * 40; i++) {
+      w.step();
+      for (const s of sheep) minGap = Math.min(minGap, Math.hypot(s.x - cow.x, s.y - cow.y) - (s.r + cow.r));
+      minDogGap = Math.min(minDogGap, Math.hypot(dog.x - cow.x, dog.y - cow.y) - (dog.r + cow.r));
+      if (i > 30 * 20) maxPanicFromCowAlone = Math.max(maxPanicFromCowAlone, ...sheep.map((s) => s.sheep!.panic));
+    }
+    expect(minGap).toBeGreaterThan(-0.15);
+    expect(minDogGap).toBeGreaterThan(-0.12);
+    expect(maxPanicFromCowAlone).toBeLessThan(0.25);
+    expect(Math.hypot(cow.x - 15, cow.y - 15)).toBeLessThan(w.balance.cattle.wanderRadius + 1);
+  }, 30000);
+  it('skirmish maps place mirrored herds, so neither side gets more obstacles', () => {
+    const w = createSkirmishWorld({ seed: 'herds' });
+    const cows = w.entities.filter((e) => e.kind === 'cow');
+    expect(cows.length).toBeGreaterThanOrEqual(6);
+    const near0 = cows.filter((c) => c.y > c.x).length, near1 = cows.filter((c) => c.x > c.y).length;
+    expect(Math.abs(near0 - near1)).toBeLessThanOrEqual(1);
+  });
+});
+
 describe('rival AI', () => {
   it('plays a fair 1v1: expands, earns and builds within six minutes', () => {
     const w = createSkirmishWorld({ seed: 'ai-test' });

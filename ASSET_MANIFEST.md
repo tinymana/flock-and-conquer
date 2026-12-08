@@ -35,6 +35,7 @@ Sources:
 | Trees: pine ×3 angles, broadleaf ×3 angles | **3D** Realistic_Pine_Tree, Verdant_Canopy | Good | Foliage colour-graded to sit with the pack |
 | Rocks ×4 | **3D** Fractured_Monolith (a boulder), Mossy_Angular_Rock | Good | |
 | Well | **3D** Thatched_Roof_Well | Good | Scenery and water point by the pen and each ranch |
+| Cattle: Holstein, Hereford, Ayrshire × 8 facings | **3D** | Good (static pose) | Wandering obstacles in skirmish (D-18). Models aren't rigged, so walking is a gentle bob, not a walk cycle |
 | Title art | Pack `reference/title.png` | Branding | Baked buttons covered by the live menu panel |
 | Winged crest logo | Supplied PNG | Final | Menu, HUD, loading, favicon |
 | Ground (grass/dirt/mud/water/bridge) | Proc | Placeholder | Pack terrain is reference-only. Tile-blended, grass reflects grazing |
@@ -44,7 +45,6 @@ Sources:
 ## Rendered but not in gameplay
 | Asset | Source | Why not used |
 |---|---|---|
-| Cattle: Holstein, Hereford, Ayrshire × 8 facings | **3D** | Cattle aren't in the brief: needs a creative-director decision (DECISIONS D-18). Static pose (models aren't rigged). |
 | Dry-stone wall, both directions | **3D** Stone_Wall_Asset | Possible Highland wall type / map borders |
 
 ## Received, not yet processed

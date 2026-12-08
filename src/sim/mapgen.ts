@@ -213,6 +213,17 @@ export function createSkirmishWorld(o: SkirmishOptions): World {
     const zr = new Rng(`${o.seed}:wild:${Math.min(i, i ^ 1)}`);
     for (let k = 0; k < n; k++) placeSheep(w, zr, i === 6 && k === 0 ? 'blacksheep' : zr.chance(0.25) ? 'blackface' : 'merino', z.cx + 1.5, z.cy + 1.5, 2.2, -1);
   });
+  // neutral cattle: wandering obstacles, in mirrored herds so neither bank gets more of them
+  const cr = new Rng(`${o.seed}:cattle`);
+  const breeds = ['holstein', 'hereford', 'ayrshire'];
+  for (const [hx, hy] of [[24, 49], [38, 70], [8, 28]] as const) {
+    const n = cr.int(w.balance.cattle.herdSize[0], w.balance.cattle.herdSize[1]);
+    const breed = cr.pick(breeds);
+    for (let k = 0; k < n; k++) {
+      const ox = cr.range(-1.5, 1.5), oy = cr.range(-1.5, 1.5);
+      for (const [x, y] of [[hx + ox, hy + oy], [hy + oy, hx + ox]]) if (!map.isSolid(Math.floor(x), Math.floor(y))) w.addCow(breed, x, y);
+    }
+  }
   w.mission = newMission('skirmish');
   w.computeClusters();
   return w;

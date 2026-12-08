@@ -11,6 +11,7 @@ import { territorySystem } from './territory';
 import { fogSystem } from './fog';
 import { aiSystem } from './ai';
 import { missionSystem, MissionState } from './mission';
+import { cattleSystem } from './cattle';
 
 export interface Cluster { x: number; y: number; r: number; n: number; members: number[] }
 
@@ -119,6 +120,18 @@ export class World {
     const e = this.base('vehicle', typeId, owner, x, y, def.radius);
     e.veh = def; e.sight = def.sight; e.influence = def.influence; e.hp = e.maxHp = 300;
     e.mover = { path: [], goalX: x, goalY: y, speed: 0, repathAt: 0, arrived: true };
+    return e;
+  }
+
+  /** Neutral cow (breed = holstein | hereford | ayrshire): a wandering obstacle. */
+  addCow(breed: string, x: number, y: number): Entity {
+    const C = this.balance.cattle;
+    const e = this.base('cow', breed, -1, x, y, C.radius);
+    e.name = `${breed[0].toUpperCase()}${breed.slice(1)} cow`; e.hp = e.maxHp = 400;
+    const d = this.rng.dir(); e.hx = d.x; e.hy = d.y;
+    e.cow = { homeX: x, homeY: y, timer: this.rng.range(0, C.graze[1]) };
+    e.mover = { path: [], goalX: x, goalY: y, speed: 0, repathAt: 0, arrived: true };
+    e.pose = 'graze';
     return e;
   }
 
@@ -241,6 +254,7 @@ export class World {
     moveSystem(this);
     sheepSystem(this);
     predatorSystem(this);
+    cattleSystem(this);
     grassSystem(this);
     if (this.mode === 'skirmish') {
       economySystem(this);

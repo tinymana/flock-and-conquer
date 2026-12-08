@@ -59,6 +59,9 @@ export function sheepSystem(w: World) {
         if (a.human!.calming > 0 && d < a.human!.calmRadius) calm += a.human!.calming;
       } else if (a.kind === 'vehicle') {
         I = a.veh!.presence * (moving > 0.3 ? 1 : 0.45); zone = B.flightZone * 0.75 + a.r; panicK = 0.9;
+      } else if (a.kind === 'cow') {
+        // an obstacle, not a threat: sheep flow round cattle without panicking
+        I = w.balance.cattle.sheepAvoid; zone = a.r + 0.9; panicK = 0;
       } else if (a.kind === 'predator') {
         const st = a.pred!.state;
         I = st === 'stalk' ? 0.55 + c.awareness * 0.6 : st === 'flee' ? 0.4 : 1.7;

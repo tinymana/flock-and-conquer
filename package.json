@@ -1,7 +1,7 @@
 {
   "name": "flock-and-conquer",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Flock & Conquer — a real-time strategy game that takes sheep herding ridiculously seriously. Tiny Mana Studios.",
   "scripts": {

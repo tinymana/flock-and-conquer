@@ -150,7 +150,7 @@ export class Hud {
       return;
     }
     if (head) {
-      el.innerHTML = `<div class="portrait" style="background-image:url('${this.portrait(e)}')"></div>
+      el.innerHTML = `<div class="portrait ${e.kind === 'cow' ? 'whole' : ''}" style="background-image:url('${this.portrait(e)}')"></div>
         <div class="info"><h3>${this.title(e)}</h3><div class="sub">${this.subtitle(e)}</div><div class="bars" data-el2="bars"></div></div>`;
     }
     this.updateBars(e);
@@ -185,6 +185,7 @@ export class Hud {
     if (e.kind === 'human') return b.url(e.human!.sprite, 'idle') ?? '';
     if (e.kind === 'vehicle') return b.url(e.veh!.sprite, 'static') ?? '';
     if (e.kind === 'predator') return b.url(e.pred!.def.sprite, 'idle') ?? '';
+    if (e.kind === 'cow') return `${this.s.base}sprites/rendered/cow_${e.type}_3.png`;
     if (e.bld?.gateEdges) return b.url('gate_closed') ?? '';
     return b.url(e.bld?.def?.sprite ?? '', e.type === 'outpost' ? 'flags' : 'static') ?? '';
   }
@@ -199,6 +200,7 @@ export class Hud {
     const owner = e.owner >= 0 ? w.players[e.owner]?.name ?? '' : e.kind === 'sheep' ? 'Wild / unbranded' : e.kind === 'predator' ? 'Predator' : 'Neutral';
     if (e.kind === 'sheep') return `${w.balance.breeds[e.type].name} · ${owner} · ${e.pose === 'graze' ? 'grazing' : e.sheep!.standOff > 0 ? 'standing off!' : e.pose}`;
     if (e.kind === 'building') return `${owner}${e.bld?.def ? ' · ' + e.bld.def.description : ''}`;
+    if (e.kind === 'cow') return `Wandering livestock · nobody's · gets in the way`;
     return owner;
   }
 
@@ -319,9 +321,9 @@ export class Hud {
       if (w.mode === 'skirmish' && e.owner !== 0 && !visibleTo(w, 0, e.x, e.y) && e.kind !== 'building') continue;
       if (e.kind === 'building' && e.owner !== 0 && w.mode === 'skirmish' && w.players[0].fog[m.cellAt(e.x, e.y)] === 0) continue;
       const [px, py] = this.worldToMini(e.x, e.y);
-      const col = e.kind === 'predator' ? (this.frame % 16 < 8 ? '#ff2020' : '#ffff40') : e.owner < 0 ? (e.kind === 'sheep' ? '#f4f0e0' : '#ddd') : w.players[e.owner]?.color === 0x3d7bff ? '#4d8bff' : '#ff4a3a';
+      const col = e.kind === 'cow' ? '#b89a72' : e.kind === 'predator' ? (this.frame % 16 < 8 ? '#ff2020' : '#ffff40') : e.owner < 0 ? (e.kind === 'sheep' ? '#f4f0e0' : '#ddd') : w.players[e.owner]?.color === 0x3d7bff ? '#4d8bff' : '#ff4a3a';
       g.fillStyle = col;
-      const s = e.kind === 'building' ? 4 : e.kind === 'sheep' ? 1.6 : 2.6;
+      const s = e.kind === 'building' ? 4 : e.kind === 'sheep' ? 1.6 : e.kind === 'cow' ? 3 : 2.6;
       g.fillRect(px - s / 2, py - s / 2, s, s);
     }
     // camera viewport

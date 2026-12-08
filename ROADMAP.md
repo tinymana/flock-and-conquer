@@ -10,7 +10,7 @@ One controllable Border Collie, 25 autonomous sheep, one shepherd, one fenced pe
 
 ## Revised priority — Two-faction skirmish prototype 🟡 (built as a first slice)
 ✅ two HQs, equal start · ✅ neutral grazing zones · ✅ territory capture/contest · ✅ renewable grass with overgrazing · ✅ wool economy · ✅ base construction · ✅ rival flock capture (rustling) · ✅ basic AI · ✅ fog of war · ✅ domination victory · ✅ predators · ✅ fence sabotage.
-🟡 faction-specific abilities (factions differ only in name/colour) · ⬜ agricultural tech tree · 🟡 AI personalities (four presets with modest differences).
+🟡 faction-specific abilities (factions differ only in name/colour; starting units stay identical by decision D-19) · ✅ neutral cattle as wandering obstacles · ⬜ agricultural tech tree · 🟡 AI personalities (four presets with modest differences).
 
 ## Phase 2 — RTS foundation 🟡
 ✅ multiple dogs, control groups, command queues, minimap, construction, resources, multiple pastures. ⬜ formation moves, rally points, unit veterancy.

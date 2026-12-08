@@ -1,6 +1,6 @@
 import type { BuildingType, DogType, HumanType, PredatorType, VehicleType } from '../config/balance';
 
-export type Kind = 'sheep' | 'dog' | 'human' | 'vehicle' | 'predator' | 'building';
+export type Kind = 'sheep' | 'dog' | 'human' | 'vehicle' | 'predator' | 'building' | 'cow';
 export type Pose = 'idle' | 'walk' | 'run' | 'graze' | 'lie' | 'bark' | 'herd' | 'attack' | 'work' | 'guard';
 
 /** The ten classic sheepdog commands (brief §9) plus RTS basics. */
@@ -67,6 +67,8 @@ export interface PredatorC {
   exitX: number; exitY: number;
 }
 
+export interface CowC { homeX: number; homeY: number; timer: number }
+
 export interface BuildingC {
   def: BuildingType | null;
   /** Footprint top-left cell and size. */
@@ -105,6 +107,7 @@ export interface Entity {
   bld?: BuildingC;
   human?: HumanType;
   veh?: VehicleType;
+  cow?: CowC;
   /** Human sabotage progress / misc timers. */
   work: number;
 }

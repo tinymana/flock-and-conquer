@@ -21,9 +21,9 @@ Numbered decisions. **Approved** = creative director said so; **Proposed** = my 
 | D-15 | Locked menu entries (Campaign, Career, Multiplayer, Trials, Sandbox, Leaderboards) are shown but disabled, labelled LOCKED. | Proposed |
 | D-16 | No audio in this build rather than placeholder noise; the pack contains none. | Proposed |
 | D-17 | Studio 3D models (trees, rocks, fences, gate, well) are rendered to isometric pixel sprites; fantasy items discarded (Silver Sentinel knight). | Approved in part: user asked to discard fantasy characters (Dec 8 2026) |
-| D-18 | Cattle models are rendered (3 breeds × 8 facings) but **not** in gameplay: cattle aren't in the brief. | Open: needs creative-director call |
+| D-18 | Cattle are **wandering obstacles**: neutral, unownable and unherdable cows that amble and graze near home. They physically block sheep, dogs, people and predators, and sheep steer round them without panicking. Mirrored herds on skirmish maps; the Herding Trial is unchanged while its Gold time is being tested. | Approved (Dec 8 2026) |
+| D-19 | Factions keep **identical starting units**. | Approved (Dec 8 2026) |
 
 ## Open questions for the creative director
-1. Cattle: ambient scenery, a neutral obstacle species, or a second livestock economy (beef/dairy)?
-2. Should factions get asymmetric starting units next (e.g. Outback starts with a Kelpie + ATV)?
-3. Herding trial difficulty: is Gold ≤ 3:30 right after you've played it?
+1. Herding trial difficulty: is Gold ≤ 3:30 right? (Creative director is play-testing.)
+2. Should cattle also wander the Herding Trial pasture, once its Gold time is settled?

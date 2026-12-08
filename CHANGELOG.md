@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 — 2026-12-08 · Cattle on the range
+- **New:** Neutral cattle (Holstein, Hereford, Ayrshire) wander and graze on skirmish maps as obstacles, in mirrored herds so it's fair. Sheep flow round them calmly; dogs, people, vehicles and wolves get shoved aside. Rendered from the studio's 3D cows in 8 directions.
+
 ## 0.1.0 — 2026-12-08 · Phase 0, Phase 1 herding trial, skirmish slice
 - **New:** Herding Trial: one Border Collie, a shepherd, 25 autonomous sheep, a fenced pen with a gate, medals for time.
 - **New:** Sheep brains: individual fear, stubbornness, loyalty, curiosity, awareness, dog-familiarity, hunger, thirst, fatigue and panic; flocking, flight zones, panic chain reactions, stand-offs, lying down.

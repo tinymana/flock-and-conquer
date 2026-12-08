@@ -150,6 +150,7 @@ export class Renderer {
     if (e.kind === 'human') return e.human!.sprite;
     if (e.kind === 'vehicle') return e.veh!.sprite;
     if (e.kind === 'predator') return e.pred!.def.sprite;
+    if (e.kind === 'cow') return `cow_${e.type}`;
     return e.bld?.def?.sprite ?? 'gate';
   }
 
@@ -160,6 +161,11 @@ export class Renderer {
     const shadow = new Sprite(this.bank.shadow);
     shadow.anchor.set(0.5);
     const name = this.spriteName(e);
+    if (e.kind === 'cow') {
+      shadow.scale.set(1.25, 0.9);
+      this.entities.addChild(root); this.shadows.addChild(shadow);
+      return { root, sprite, shadow, last: '', phase: (e.id * 0.618) % 1 };
+    }
     if (e.kind === 'building') {
       sprite.anchor.set(0.5, 1);
       const frames = this.bank.get(name, 'static') ?? this.bank.get(name, 'flags');
@@ -202,6 +208,15 @@ export class Renderer {
     v.root.position.set(sx, sy);
     v.root.zIndex = sy;
     v.shadow.position.set(sx, sy);
+    if (e.kind === 'cow') {
+      // 8 rendered facings: frames 0-7 face SW, S, SE, E, NE, N, NW, W on screen
+      const sxd = e.hx - e.hy, syd = (e.hx + e.hy) * 0.5;
+      const k = ((Math.round(Math.atan2(syd, sxd) / (Math.PI / 4)) % 8) + 8) % 8;
+      const r = this.bank.rendered.get(`cow_${e.type}_${(3 - k + 8) % 8}`);
+      if (r) { v.sprite.texture = r.tex; v.sprite.anchor.set(r.ox / r.w, r.oy / r.h); }
+      v.sprite.y = e.pose === 'walk' ? -Math.abs(Math.sin(this.time * 5 + v.phase * 6)) * 1.2 : 0;
+      return;
+    }
     const name = this.spriteName(e);
     const anim = e.kind === 'vehicle' ? 'static' : poseToAnim(e, name);
     const frames = this.bank.get(name, anim);
