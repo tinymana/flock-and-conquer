@@ -13,8 +13,10 @@ window.loadModel = async (url) => {
   const box = new THREE.Box3().setFromObject(root), size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
   root.position.sub(new THREE.Vector3(c.x, box.min.y, c.z));
   let tris = 0; root.traverse((o) => { if (o.isMesh) { tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3; o.castShadow = false; } });
-  window.model = root; window.msize = size;
-  return { size: [size.x, size.y, size.z], tris, anims: gltf.animations.length };
+  window.model = root; window.msize = size; window.mbase = root.position.clone(); window.poseDy = 0;
+  window.clips = gltf.animations;
+  window.mixer = gltf.animations.length ? new THREE.AnimationMixer(root) : null;
+  return { size: [size.x, size.y, size.z], tris, anims: gltf.animations.map((a) => [a.name, +a.duration.toFixed(2), a.tracks.length]) };
 };
 // isometric-style view: orthographic camera, elevation ~30deg, azimuth in degrees
 window.render = (az, W, H, elev = 30) => {
@@ -40,6 +42,9 @@ window.renderIso = (az, K, W, H, opts = {}) => {
   const m = window.model;
   m.scale.setScalar(opts.scale ?? 1);
   m.rotation.set(0, 0, 0);
+  // the ground offset found at scale 1 must scale with the model, or off-origin models float away
+  m.position.copy(window.mbase).multiplyScalar(opts.scale ?? 1);
+  m.position.y += (window.poseDy ?? 0) * (opts.scale ?? 1);
   if (opts.hinge) {
     // swing about the left end (x = -len/2), for an open gate
     const pivot = new THREE.Group(); const len = window.msize.x * (opts.scale ?? 1);
@@ -58,6 +63,92 @@ window.renderIso = (az, K, W, H, opts = {}) => {
   const url = renderer.domElement.toDataURL('image/png');
   if (window._undo) window._undo();
   return url;
+};
+// Pose a rigged model at time t (seconds) of clip i.
+window.pose = (i, t) => {
+  if (!window.mixer) return false;
+  window.mixer.stopAllAction();
+  const a = window.mixer.clipAction(window.clips[i]); a.reset(); a.play();
+  window.mixer.setTime(t);
+  window.model.updateMatrixWorld(true);
+  return true;
+};
+window.bones = () => {
+  const out = []; let sk = null;
+  window.model.traverse((o) => { if (o.isSkinnedMesh && !sk) sk = o.skeleton; });
+  if (!sk) return null;
+  window.model.updateMatrixWorld(true);
+  const v = new THREE.Vector3();
+  for (const b of sk.bones) { b.getWorldPosition(v); out.push({ n: b.name, p: b.parent?.isBone ? b.parent.name : null, x: +v.x.toFixed(3), y: +v.y.toFixed(3), z: +v.z.toFixed(3) }); }
+  return out;
+};
+// ---- procedural rig for the rigged Meshy sheep (no clips in the export) ----
+const RIG = {
+  FL: ['Bone_035', 'Bone_034', 'Bone_033'], FR: ['Bone_041', 'Bone_040', 'Bone_039'],
+  HL: ['Bone_021', 'Bone_020', 'Bone_019'], HR: ['Bone_016', 'Bone_015', 'Bone_014'],
+  neck: 'Bone_029', neck2: 'Bone_028', head: 'Bone_026', tail: 'Bone_007', jaw: 'Bone_047', earL: 'Bone_043', earR: 'Bone_045',
+};
+let rest = null;
+function setupRig() {
+  const bones = {}; let sk = null;
+  window.model.traverse((o) => { if (o.isSkinnedMesh) { o.frustumCulled = false; sk = sk ?? o.skeleton; } });
+  for (const b of sk.bones) bones[b.name] = b;
+  if (window.model.parent) window.model.parent.remove(window.model);
+  window.model.rotation.set(0, 0, 0); window.model.scale.setScalar(1); window.model.updateMatrixWorld(true);
+  const r = {};
+  const mq = new THREE.Quaternion(); window.model.getWorldQuaternion(mq); const mqi = mq.clone().invert();
+  for (const [n, b] of Object.entries(bones)) {
+    const pw = new THREE.Quaternion(); if (b.parent) b.parent.getWorldQuaternion(pw);
+    pw.premultiply(mqi); // parent rotation relative to the model root
+    r[n] = { local: b.quaternion.clone(), pw, pwi: pw.clone().invert() };
+  }
+  rest = { bones, r, y0: window.model.position.y };
+}
+const X = new THREE.Vector3(1, 0, 0), Y = new THREE.Vector3(0, 1, 0);
+function rot(name, axis, ang) {
+  const b = rest.bones[name], R = rest.r[name]; if (!b) return;
+  const q = new THREE.Quaternion().setFromAxisAngle(axis, ang);
+  // L' = Pw^-1 * Q * Pw * L  (rotation about a model-space axis through the joint)
+  b.quaternion.copy(R.pwi).multiply(q).multiply(R.pw).multiply(R.local);
+}
+function resetRig() { for (const [n, b] of Object.entries(rest.bones)) b.quaternion.copy(rest.r[n].local); window.poseDy = 0; }
+// kind: idle | walk | run | graze | lie ; p in [0,1)
+window.poseSheep = (kind, p, opt = {}) => {
+  if (!rest) setupRig();
+  resetRig();
+  const T = Math.PI * 2, sgnK = opt.knee ?? 1, sgnS = opt.swing ?? 1;
+  const leg = (L, swing, knee, lower = 0) => { rot(RIG[L][0], X, swing * sgnS); rot(RIG[L][1], X, knee * sgnK); rot(RIG[L][2], X, lower * sgnK); };
+  if (kind === 'walk' || kind === 'run') {
+    const A = kind === 'walk' ? 0.42 : 0.75, Kb = kind === 'walk' ? 0.55 : 1.0;
+    // walk: diagonal pairs; run: bounding (fronts together, hinds together, half a cycle apart)
+    const ph = kind === 'walk' ? { FL: 0, HR: 0, FR: 0.5, HL: 0.5 } : { FL: 0, FR: 0.08, HL: 0.5, HR: 0.58 };
+    for (const L of ['FL', 'FR', 'HL', 'HR']) {
+      const a = T * (p + ph[L]);
+      const front = L[0] === 'F';
+      leg(L, Math.sin(a) * A, Math.max(0, Math.cos(a)) * Kb * (front ? -1 : 1), Math.max(0, Math.cos(a)) * Kb * 0.4 * (front ? 1 : -1));
+    }
+    window.poseDy = kind === 'run' ? Math.abs(Math.sin(T * p)) * 0.12 : Math.abs(Math.sin(T * p * 2)) * 0.025;
+    rot(RIG.neck, X, kind === 'run' ? -0.15 : Math.sin(T * p * 2) * 0.05);
+    rot(RIG.tail, X, kind === 'run' ? -0.5 : 0.1);
+  } else if (kind === 'graze') {
+    rot(RIG.neck, X, 0.95 * (opt.neck ?? 1)); rot(RIG.neck2, X, 0.35 * (opt.neck ?? 1));
+    rot(RIG.head, X, 0.15 + Math.sin(T * p) * 0.12 * (opt.neck ?? 1));
+    rot(RIG.jaw, X, Math.max(0, Math.sin(T * p * 2)) * 0.25);
+    for (const L of ['FL', 'FR']) leg(L, -0.08, 0.05, 0);
+  } else if (kind === 'lie') {
+    const f = opt.front ?? [-1.3, 2.1, -1.1], h = opt.hind ?? [-1.1, 1.9, -1.2];
+    for (const L of ['FL', 'FR']) leg(L, f[0], f[1], f[2]);
+    for (const L of ['HL', 'HR']) leg(L, h[0], h[1], h[2]);
+    window.poseDy = -(opt.drop ?? 0.52);
+    rot(RIG.neck, X, 0.2);
+  } else {
+    // idle: breathing and an occasional ear flick / head turn
+    rot(RIG.head, Y, Math.sin(T * p) * 0.25);
+    rot(RIG.earL, X, Math.max(0, Math.sin(T * p * 3)) * 0.4);
+    window.poseDy = Math.sin(T * p) * 0.01;
+  }
+  window.model.updateMatrixWorld(true);
+  return true;
 };
 window.ready = true;
 </script></body></html>

@@ -17,8 +17,11 @@ Sources:
 ## In use
 | Asset | Source | State | Notes |
 |---|---|---|---|
-| Sheep idle/walk/run/graze/lie (5 frames each) | Pack, re-keyed | Prototype | Single facing; shorn sheep drawn 14% smaller |
-| Black sheep idle | Pack atlas, extracted | Prototype | Used for the rare Black Sheep breed (idle frames for all poses) |
+| **Merino sheep, 8 directions** — idle 4, walk 8, run 6, graze 4, lie 1 frames per direction | **3D** White_Sheep_3D (rigged, no clips) | Good | Animated by a procedural rig in `tools/assets/isorender.html` (diagonal-pair walk, bounding gallop, head-down graze, folded lie-down); `public/assets/sprites/sheep3d/merino.*` |
+| **Highland Blackface sheep, 8 directions** | **3D** Latxa_Lamb | Good (static pose) | Not rigged: walking is a trot-bob |
+| **Black sheep (rare), 8 directions** | **3D** Woolly_Wanderer | Good (static pose) | Brown-black shaggy fleece |
+| **Shorn sheep, 8 directions** | **3D** Lanolin_The_Sheep | Good (static pose) | Shown briefly after shearing until the fleece regrows |
+| Sheep idle/walk/run/graze/lie, black sheep idle | Pack, re-keyed | Fallback only | Used if the 3D sheep atlases fail to load |
 | Ram idle | Pack atlas, extracted | Prototype | Not yet in gameplay |
 | Border Collie idle/run/herd/bark/lie | Pack, re-keyed | Prototype | Black fur restored |
 | Kelpie idle/run/herd/bark/lie | Pack, re-keyed | Prototype | Atlas "lie down" frames are drawn black-and-white, not kelpie tan (atlas error) |

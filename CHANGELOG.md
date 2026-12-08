@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-08 · New sheep
+- **Improved:** Sheep are now rendered from the studio's 3D sheep in 8 directions. Merinos have real walk, run, graze and lie-down animation from a procedural rig; Highland Blackface, the rare black sheep and freshly shorn sheep each have their own model. They face the way they move instead of sliding sideways, and sit at the same scale as the dogs.
+- **Fixed:** The 3D render tool placed off-origin models wrongly when rendering at reduced scale.
+
 ## 0.1.1 — 2026-12-08 · Cattle on the range
 - **New:** Neutral cattle (Holstein, Hereford, Ayrshire) wander and graze on skirmish maps as obstacles, in mirrored herds so it's fair. Sheep flow round them calmly; dogs, people, vehicles and wolves get shoved aside. Rendered from the studio's 3D cows in 8 directions.
 

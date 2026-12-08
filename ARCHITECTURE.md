@@ -49,6 +49,7 @@ A* (8-neighbour, no corner cutting through fences) with string-pulling. Straight
 - **Ground:** painted top-down into one canvas (24 px/tile, procedural, colour-blended between tiles) and shown through an isometric affine matrix, so every tile is a true 2:1 diamond. Grass tiles repaint as they're eaten and regrow.
 - **Fog:** one pixel per tile, linear-filtered, same transform.
 - **Sprites:** foot-anchored, depth-sorted by screen y, mirrored by screen-space facing (the pack's art faces right only). Building sprites are anchored to the footprint's bottom vertex.
+- **Animated 3D sheep:** the rigged sheep export has no animation clips, so `isorender.html` poses its skeleton procedurally (joint rotations about the body's sideways axis) and renders each frame in 8 directions; `packatlas.py` packs one atlas per breed with per-frame ground anchors.
 - **Studio 3D models → sprites:** `tools/assets/isorender.mjs` renders GLBs with an orthographic camera matched to the game (45.25 px per tile, 30° elevation), and `postrender.py` pixelates them and records exact ground anchors. Fences render exactly one tile edge long in both directions.
 
 ## Performance (measured, not claimed)

@@ -217,6 +217,7 @@ export class Renderer {
       v.sprite.y = e.pose === 'walk' ? -Math.abs(Math.sin(this.time * 5 + v.phase * 6)) * 1.2 : 0;
       return;
     }
+    if (e.kind === 'sheep' && this.drawSheep3d(e, v)) return;
     const name = this.spriteName(e);
     const anim = e.kind === 'vehicle' ? 'static' : poseToAnim(e, name);
     const frames = this.bank.get(name, anim);
@@ -257,6 +258,44 @@ export class Renderer {
         v.mark.ellipse(0, 0, rx, ry).stroke({ width: sel ? 2 : 1.25, color: sel ? 0x6dff7a : col, alpha: sel ? 1 : 0.75 });
       }
     }
+  }
+
+  /**
+   * Sheep from the studio's 3D models: 8 facings, animated Merino (idle/walk/run/graze/lie),
+   * static Blackface and black sheep (bob when moving), and a short-fleeced look after shearing.
+   * Returns false to fall back to the 2D pack sprites if the atlases didn't load.
+   */
+  private drawSheep3d(e: Entity, v: View): boolean {
+    const c = e.sheep!;
+    const breedGroup = e.type === 'blackface' ? 'blackface' : e.type === 'blacksheep' ? 'blacksheep' : 'merino';
+    const group = c.wool < 0.18 ? 'shorn' : breedGroup;
+    const frames = this.bank.sheep.get(group);
+    if (!frames) return false;
+    // facing -> one of 8 screen directions (frames 0-7 face SW, S, SE, E, NE, N, NW, W)
+    const sxd = e.hx - e.hy, syd = (e.hx + e.hy) * 0.5;
+    const k = ((Math.round(Math.atan2(syd, sxd) / (Math.PI / 4)) % 8) + 8) % 8;
+    const dir = (3 - k + 8) % 8;
+    const anim = e.pose === 'graze' ? 'graze' : e.pose === 'lie' ? 'lie' : e.pose === 'run' ? 'run' : e.pose === 'walk' ? 'walk' : 'idle';
+    const count: Record<string, number> = { idle: 4, walk: 8, run: 6, graze: 4, lie: 1 };
+    let f = frames.get(`${anim}_${dir}_0`) ? anim : 'idle';
+    const n = frames.get(`${f}_${dir}_1`) ? count[f] : 1;
+    const sp = Math.hypot(e.vx, e.vy);
+    const rate = f === 'walk' ? 2.2 * Math.max(0.5, sp) : f === 'run' ? 2.4 * Math.max(1, sp) : f === 'graze' ? 1.6 : 0.7;
+    const idx = n > 1 ? Math.floor((this.time * rate + v.phase * n)) % n : 0;
+    const fr = frames.get(`${f}_${dir}_${idx}`);
+    if (!fr) return false;
+    v.sprite.texture = fr.tex;
+    v.sprite.anchor.set(fr.ox / fr.w, fr.oy / fr.h);
+    const kScale = 0.94 + 0.06 * Math.min(1, c.wool * 1.5);
+    v.sprite.scale.set(kScale);
+    // static breeds trot with a bob instead of a walk cycle
+    v.sprite.y = n === 1 && sp > 0.15 && e.pose !== 'lie' ? -Math.abs(Math.sin(this.time * (8 + sp * 3) + v.phase * 6)) * 1.6 : 0;
+    v.sprite.tint = c.lastAttacker && e.hp < e.maxHp ? 0xffcccc : 0xffffff;
+    if (v.mark) {
+      v.mark.clear();
+      if (e.owner >= 0) v.mark.circle(1, -12 + v.sprite.y, 2.4).fill({ color: this.w.players[e.owner]?.color ?? 0xffffff, alpha: 0.95 });
+    }
+    return true;
   }
 
   // ------------------------------------------------------------------ fences & gates
@@ -385,8 +424,8 @@ export class Renderer {
         const [vx, vy] = toScreen(x + e.vx * 0.6, y + e.vy * 0.6);
         g.moveTo(sx, sy).lineTo(vx, vy).stroke({ width: 1, color: 0x9ff7ff, alpha: 0.9 });
         const p = e.sheep.panic;
-        g.circle(sx, sy - 22, 2.5).fill({ color: p > 0.55 ? 0xff3020 : p > 0.25 ? 0xffb020 : 0x40e060 });
-        if (e.sheep.standOff > 0) g.circle(sx, sy - 22, 5).stroke({ width: 1, color: 0xff00ff });
+        g.circle(sx, sy - 28, 2.5).fill({ color: p > 0.55 ? 0xff3020 : p > 0.25 ? 0xffb020 : 0x40e060 });
+        if (e.sheep.standOff > 0) g.circle(sx, sy - 28, 5).stroke({ width: 1, color: 0xff00ff });
       } else if (e.dog) {
         // influence radius (flight-zone radius of an average sheep for this dog's current pressure)
         const r = B.sheep.flightZone * (0.55 + 0.5 * 0.9) * (1 - 0.35 * 0.35) * (0.75 + 0.25 * e.dog.def.presence) * Math.min(1.2, B.dogs.intensity[e.dog.state] + 0.3);

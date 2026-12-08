@@ -22,6 +22,8 @@ export class SpriteBank {
   missing: string[] = [];
   /** Isometric renders of the studio's 3D models (trees, rocks, fences, gates, well, cattle). */
   rendered = new Map<string, { tex: Texture; ox: number; oy: number; w: number; h: number }>();
+  /** 8-direction sheep rendered from the studio's 3D models: group -> 'anim_dir_frame' -> frame. */
+  sheep = new Map<string, Map<string, { tex: Texture; ox: number; oy: number; w: number; h: number }>>();
 
   constructor(readonly base: string) {}
 
@@ -49,6 +51,20 @@ export class SpriteBank {
     }));
     this.makeProcedural();
     await this.loadRendered();
+    await Promise.all(['merino', 'blackface', 'blacksheep', 'shorn'].map((g) => this.loadSheepAtlas(g)));
+  }
+
+  private async loadSheepAtlas(group: string) {
+    try {
+      const meta = await (await fetch(`${this.base}sprites/sheep3d/${group}.json`)).json();
+      const sheet: Texture = await Assets.load(`${this.base}sprites/sheep3d/${meta.image}`);
+      sheet.source.scaleMode = 'nearest';
+      const frames = new Map<string, { tex: Texture; ox: number; oy: number; w: number; h: number }>();
+      for (const [k, f] of Object.entries(meta.frames) as [string, { x: number; y: number; w: number; h: number; ox: number; oy: number }][]) {
+        frames.set(k, { tex: new Texture({ source: sheet.source, frame: new Rectangle(f.x, f.y, f.w, f.h) }), ox: f.ox, oy: f.oy, w: f.w, h: f.h });
+      }
+      this.sheep.set(group, frames);
+    } catch { this.missing.push(`sheep3d/${group}`); }
   }
 
   private async loadRendered() {

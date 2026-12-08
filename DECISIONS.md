@@ -23,6 +23,7 @@ Numbered decisions. **Approved** = creative director said so; **Proposed** = my 
 | D-17 | Studio 3D models (trees, rocks, fences, gate, well) are rendered to isometric pixel sprites; fantasy items discarded (Silver Sentinel knight). | Approved in part: user asked to discard fantasy characters (Dec 8 2026) |
 | D-18 | Cattle are **wandering obstacles**: neutral, unownable and unherdable cows that amble and graze near home. They physically block sheep, dogs, people and predators, and sheep steer round them without panicking. Mirrored herds on skirmish maps; the Herding Trial is unchanged while its Gold time is being tested. | Approved (Dec 8 2026) |
 | D-19 | Factions keep **identical starting units**. | Approved (Dec 8 2026) |
+| D-20 | Sheep art comes from the studio's 3D sheep (creative director: the 2D pack sheep "look weird"): rigged White Sheep → animated Merino; Latxa → Blackface; Woolly Wanderer → black sheep; Lanolin → shorn look. Pack sheep kept as fallback. | Approved (Dec 8 2026) |
 
 ## Open questions for the creative director
 1. Herding trial difficulty: is Gold ≤ 3:30 right? (Creative director is play-testing.)

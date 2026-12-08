@@ -46,10 +46,11 @@ for fn in sorted(os.listdir(src)):
     crop = (img[y0:y1, x0:x1] * 255).astype(np.uint8)
     name = fn[:-4]
     im = Image.fromarray(crop, 'RGBA')
-    if name.startswith('tree_'):
-        # foliage renders flat and olive next to the pack's saturated pixel art: lift it a little
-        from PIL import ImageEnhance
-        rgb_im = ImageEnhance.Brightness(ImageEnhance.Color(im.convert('RGB')).enhance(1.4)).enhance(1.12)
+    from PIL import ImageEnhance
+    grade = (1.4, 1.12) if name.startswith('tree_') else (1.0, 1.22) if name.startswith(('merino_', 'shorn_')) else (1.0, 1.1) if name.startswith(('blackface_', 'blacksheep_')) else None
+    if grade:
+        # renders come out flat next to the pack's bright pixel art: foliage needs colour, fleece needs light
+        rgb_im = ImageEnhance.Brightness(ImageEnhance.Color(im.convert('RGB')).enhance(grade[0])).enhance(grade[1])
         im = Image.merge('RGBA', (*rgb_im.split(), im.split()[3]))
     im.save(os.path.join(out, fn), optimize=True)
     meta[name] = {'w': int(x1 - x0), 'h': int(y1 - y0), 'ox': float(W / 4 - x0), 'oy': float(H / 4 - y0)}

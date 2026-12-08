@@ -12,8 +12,9 @@ await page.goto('http://localhost:8812/index.html'); await page.waitForFunction(
 let loaded = '';
 for (const j of jobs) {
   if (loaded !== j.model) { await page.evaluate((u) => window.loadModel(u), `models/${j.model}.glb`); loaded = j.model; }
+  if (j.pose) await page.evaluate((q) => window.poseSheep(q.kind, q.p, q.opt || {}), j.pose);
   const png = await page.evaluate((j) => window.renderIso(j.az, j.K * 2, j.W * 2, j.H * 2, j.opts || {}), j);
   writeFileSync(`${out}/${j.name}.png`, Buffer.from(png.split(',')[1], 'base64'));
-  console.log('rendered', j.name);
 }
-await browser.close(); srv.kill();
+console.log('rendered', jobs.length);
+await browser.close(); srv.kill(); process.exit(0);

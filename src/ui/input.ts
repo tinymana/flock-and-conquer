@@ -149,7 +149,7 @@ export class Input {
         if (e.bld?.gateEdges) { d = Math.hypot(px - sx, py - (sy - 8 * z)); if (d > 22 * z) continue; d += 4; }
         else { const b = e.bld!; const [cx, cy] = r.worldToScreen(b.cx + b.size / 2, b.cy + b.size / 2); const dx = Math.abs(px - cx) / (b.size * 32 * z), dy = Math.abs(py - (cy - 20 * z)) / (b.size * 26 * z + 20 * z); if (dx + dy > 1.1) continue; d = 30 + (dx + dy) * 10; }
       } else {
-        const h = (e.kind === 'human' ? 34 : e.kind === 'vehicle' || e.kind === 'cow' ? 30 : 18) * z;
+        const h = (e.kind === 'human' ? 34 : e.kind === 'vehicle' || e.kind === 'cow' ? 30 : e.kind === 'sheep' ? 22 : 18) * z;
         const dx = px - sx, dy = py - (sy - h / 2);
         if (Math.abs(dx) > 18 * z || Math.abs(dy) > h / 2 + 6 * z) continue;
         d = Math.hypot(dx, dy) + (e.owner === 0 && e.kind !== 'sheep' ? -20 : e.kind === 'sheep' ? 6 : 0);

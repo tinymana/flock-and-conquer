@@ -2,6 +2,21 @@
   "_howto": "Newest first. Add an entry at the top each time you push an update; the website reads this file. tag: new | improved | fixed. Written for players, not developers.",
   "notes": [
     {
+      "version": "0.1.2",
+      "date": "2026-12-08",
+      "title": "New sheep",
+      "items": [
+        {
+          "tag": "improved",
+          "text": "Brand-new sheep, made from our 3D models. They face all 8 directions and actually walk, gallop, graze and lie down instead of sliding sideways."
+        },
+        {
+          "tag": "new",
+          "text": "Each breed has its own look: fluffy white Merinos, black-faced Highland Blackface, the shaggy rare black sheep, and a slim freshly-shorn look after a trip to the shearing shed."
+        }
+      ]
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-08",
       "title": "Cattle on the range",

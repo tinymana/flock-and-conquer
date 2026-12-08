@@ -146,11 +146,11 @@ export class Hud {
     this.selKey = key;
     if (sel.length > 1 && !head) { this.updateBars(sel[0]); return; }
     if (sel.length > 1) {
-      el.innerHTML = `<div class="multi">${sel.slice(0, 18).map((u) => `<div class="mini-portrait" style="background-image:url('${this.portrait(u)}')" title="${u.name}"></div>`).join('')}</div><div class="multi-label">${sel.length} SELECTED</div>`;
+      el.innerHTML = `<div class="multi">${sel.slice(0, 18).map((u) => `<div class="mini-portrait ${u.kind === 'sheep' || u.kind === 'cow' ? 'whole' : ''}" style="background-image:url('${this.portrait(u)}')" title="${u.name}"></div>`).join('')}</div><div class="multi-label">${sel.length} SELECTED</div>`;
       return;
     }
     if (head) {
-      el.innerHTML = `<div class="portrait ${e.kind === 'cow' ? 'whole' : ''}" style="background-image:url('${this.portrait(e)}')"></div>
+      el.innerHTML = `<div class="portrait ${e.kind === 'cow' || e.kind === 'sheep' ? 'whole' : ''}" style="background-image:url('${this.portrait(e)}')"></div>
         <div class="info"><h3>${this.title(e)}</h3><div class="sub">${this.subtitle(e)}</div><div class="bars" data-el2="bars"></div></div>`;
     }
     this.updateBars(e);
@@ -180,7 +180,7 @@ export class Hud {
 
   private portrait(e: Entity): string {
     const b = this.s.bank;
-    if (e.kind === 'sheep') return b.url(this.s.world.balance.breeds[e.type].sprite, 'idle') ?? '';
+    if (e.kind === 'sheep') return `${this.s.base}sprites/sheep3d/portrait_${e.type === 'blackface' || e.type === 'blacksheep' ? e.type : 'merino'}.png`;
     if (e.kind === 'dog') return b.url(e.dog!.def.sprite, 'idle') ?? '';
     if (e.kind === 'human') return b.url(e.human!.sprite, 'idle') ?? '';
     if (e.kind === 'vehicle') return b.url(e.veh!.sprite, 'static') ?? '';
